@@ -1257,6 +1257,59 @@ p, dd, li { text-wrap: pretty; }
 @media (max-width: 900px) {
   .hero .wrap { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* 取引実績 */
+section.rec { padding-top: 0; }
+.recs {
+  margin: 36px 0 0;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr);
+}
+.recs > div { padding: 26px 0 26px 32px; border-left: 1px solid var(--line); }
+.recs > div:first-child { padding-left: 0; border-left: 0; }
+.recs dt { font-weight: 700; font-size: 18px; line-height: 1.5; color: var(--ink); word-break: auto-phrase; }
+.recs dd { margin: 0; }
+.recs b { font-family: var(--num); font-weight: 600; font-size: 76px; line-height: 1.15; color: var(--blue); letter-spacing: -0.01em; }
+.recs .main b { font-size: 108px; line-height: 1; }
+.recs span { font-weight: 700; font-size: 20px; margin-left: 8px; color: var(--ink); }
+.recs > div { display: flex; flex-direction: column; }
+.recs dd:not(.at) { margin-top: auto; }
+.recs .at { font-size: 16px; color: var(--note); }
+@media (max-width: 900px) {
+  .recs { grid-template-columns: minmax(0, 1fr); }
+  .recs > div { padding: 20px 0; border-left: 0; border-top: 1px solid var(--line); }
+  .recs > div:first-child { border-top: 0; }
+  .recs .main b { font-size: 88px; }
+  .recs b { font-size: 64px; }
+}
+
+/* 統合で足した章 */
+.toc{background:var(--deep)}.toc ol{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 28px}.toc a{display:block;padding:8px 0;color:#fff;text-decoration:none;font-size:17px;font-weight:500;line-height:1.6}.toc a:hover{text-decoration:underline;text-underline-offset:4px}
+section{scroll-margin-top:0}
+h3.sub{font-size:26px;margin-top:56px}h3.sub0{font-size:24px;margin-bottom:16px}
+.how.two{margin-top:56px;gap:40px}.how.two .mins{margin-top:0;grid-template-columns:minmax(0,1fr)}
+.steps{margin-top:36px}section.band .steps li{background:#fff}
+.recx{margin-top:56px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px}.recx h3{font-size:24px;margin-bottom:8px}
+.rl{margin:0}.rl>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}.rl dt{font-family:var(--display);font-weight:900;font-size:20px;line-height:1.4;color:var(--blue)}.rl dd{margin:0;font-size:16.5px;line-height:1.7}
+.tri{margin-top:36px;display:grid;grid-template-columns:5fr 8fr 5fr;gap:4px}.tri>div{padding:22px 26px;background:var(--blue);color:#fff;border-radius:4px}.tri>div:nth-child(2){background:#4a98d3;background:#2f7fbd}.tri>div:nth-child(3){background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}.tri b{font-family:var(--num);font-weight:600;font-size:60px;line-height:1}.tri span{display:block;font-weight:700;font-size:18px;line-height:1.5;margin-top:4px}
+.levers{margin-top:20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.levers>div{background:#fff;border-radius:6px;padding:24px 26px}.levers h4{font-family:var(--display);font-weight:900;font-size:20px;line-height:1.5;color:var(--blue);margin:0 0 8px}.levers p{font-size:17px;line-height:1.75}
+.levers+.dt{margin-top:36px}
+.dt{background:#fff;border:1px solid var(--line);border-radius:6px;margin-top:12px}.dt>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;padding:20px 26px;font-family:var(--display);font-weight:900;font-size:21px;line-height:1.5;color:var(--ink)}.dt>summary::-webkit-details-marker{display:none}.dt>summary::after{content:"＋";margin-left:12px;font-size:24px;line-height:1;color:var(--blue)}.dt[open]>summary::after{content:"−"}.dt>summary:hover{background:var(--wash)}.dt .n{flex:1;min-width:0}.dt summary .c{font-family:var(--body);font-weight:500;font-size:16px;color:var(--note);white-space:nowrap}.dt summary .k{font-family:var(--num);font-weight:600;font-size:34px;line-height:1;color:var(--blue);width:28px}
+.dt>table,.dt>.tw,.dt>.keep,.dt>.cards,.dt>.dl{margin:0 26px 26px}.dt>table{width:calc(100% - 52px)}.dt>.dl{font-size:16px;color:var(--note);margin-bottom:8px}
+.dts{margin-top:36px}#fee .dt{margin-top:28px}
+.ba{width:100%;border-collapse:collapse;border-top:2px solid var(--ink);font-size:17px;line-height:1.7;background:#fff}.tw{margin-top:32px}.dt .tw{margin-top:0}.ba th,.ba td{text-align:left;vertical-align:top;padding:14px 18px 14px 0;border-bottom:1px solid var(--line)}.ba thead th{font-size:15px;color:var(--note)}.ba tbody th{width:25%;font-weight:700;color:var(--ink)}.ba tbody th>span{font-family:var(--num);font-weight:600;font-size:24px;line-height:1;color:var(--blue);margin-right:12px}.ba .hm{min-width:88px}.fee2 th small,.fee2 .p small{display:block;font-weight:400;font-size:15px;line-height:1.65;color:var(--note)}.fee2 .p{width:30%;font-weight:700;color:var(--ink)}.fee2 .p b{display:block;font-weight:500;font-size:15px;color:var(--note)}.fee2 td:nth-child(2){font-size:16px}
+#safe tbody tr:nth-child(1) th{color:var(--sun-deep)}#safe tbody tr:nth-child(1) th>span{color:var(--sun-deep)}
+.four{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.four li{border-top:1px solid var(--line);padding:18px 0;font-size:17px;line-height:1.75}.four b{display:block;font-family:var(--display);font-weight:900;font-size:20px;color:var(--ink)}
+.keep{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}.keep>div{border-top:1px solid var(--line);padding:14px 0}.keep b{font-family:var(--display);font-weight:900;font-size:19px;color:var(--ink)}.keep p{font-size:16.5px;line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}.card{border-top:1px solid var(--line);padding:22px 0 18px;min-width:0}.card .id{font-family:var(--num);font-weight:600;font-size:22px;color:var(--blue);margin-right:10px}.card .star{font-size:14px;font-weight:700;color:var(--sun-deep);background:var(--sun-wash);padding:3px 10px;border-radius:3px}.card h3{font-size:20px;margin:2px 0 8px}.card p{font-size:16.5px;line-height:1.75}.card .lbl{display:inline-block;font-size:14px;font-weight:700;line-height:1.5;color:var(--note);border:1px solid var(--line);padding:1px 8px;border-radius:3px;margin-right:8px}.card dl{margin:12px 0 0;font-size:16px;line-height:1.7}.card dt{font-weight:700;font-size:14.5px;color:var(--blue)}.card dd{margin:0 0 6px}
+.sim{margin-top:28px}.simg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.ask6{margin-top:40px;border-top:1px solid rgba(255,255,255,.3);padding-top:20px}.ask6 summary{cursor:pointer;font-weight:700;font-size:18px}.ask6 ol{margin:14px 0 0;padding-left:1.4em;display:grid;gap:10px;font-size:17px;line-height:1.75;color:#e6f1fa;max-width:46em}
+@media (max-width:900px){.toc ol,.recx,.levers,.four,.keep,.cards,.simg{grid-template-columns:minmax(0,1fr)}.toc ol{gap:0}.toc a{border-bottom:1px solid rgba(255,255,255,.18);padding:11px 0}.toc li:last-child a{border-bottom:0}.recx,.simg{gap:36px}.tri{grid-template-columns:minmax(0,1fr)}.tri>div{display:flex;align-items:center;gap:18px;padding:16px 22px}.tri span{margin:0}.rl>div{grid-template-columns:minmax(0,1fr);gap:2px}.dt>summary{padding:18px 18px;font-size:19px;gap:12px}.dt>table,.dt>.tw,.dt>.keep,.dt>.cards,.dt>.dl{margin-left:18px;margin-right:18px}.dt>table{width:calc(100% - 36px)}.ba thead{display:none}.ba tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}.ba tbody th,.ba td,.fee2 .p{display:block;width:100%;border:0;padding:4px 0}.ba td::before{content:attr(data-l);display:block;font-size:14px;font-weight:700;color:var(--note)}h3.sub{font-size:23px}}
+@media print{.dt>summary::after{content:""}}
+.pick .ask6 ol li{background:none;box-shadow:none;border:0;border-radius:0;padding:0;margin:0;color:#e6f1fa;display:list-item}
+.pick .ask6 ol{list-style:decimal}.pick .ask6 ol li::marker{color:#fff;font-weight:700}
 </style>
 </head>
 <body>
@@ -1280,6 +1333,9 @@ p, dd, li { text-wrap: pretty; }
   </aside>
 </div></header>
 
+<nav class="toc" aria-label="このページの内容"><div class="wrap"><ol>
+<li><a href="#s1">7つの課題と、2人がすること</a></li><li><a href="#week">12か月後の、ある1週間</a></li><li><a href="#s3">2人の顧問と、取引実績</a></li><li><a href="#s4">12か月の歩み</a></li><li><a href="#work">18の業務の仕分け</a></li><li><a href="#safe">情報漏洩への備え</a></li><li><a href="#menu">ご支援できる19の取り組み</a></li><li><a href="#fee">費用</a></li>
+</ol></div></nav>
 <main>
 <section id="s1"><div class="wrap">
   <h2 class="t">7つの課題と、満足の変化</h2>
@@ -1385,6 +1441,8 @@ p, dd, li { text-wrap: pretty; }
   </article>
 </div></section>
 
+<section id="week"> <div class="wrap"> <h2 class="t">12か月後の、ある1週間</h2> <p class="intro"> <span class="tag">当社の想定</span>ご回答と貴院のサイトをもとに思い描いた姿で、曜日は仮のものです。患者さんの個別の情報をAIに入れる場面は、ありません。 </p> <div class="week"> <div class="day"> <div class="w">月曜<small>診療の前</small></div> <div> <h3>決めることが、1枚にそろっている</h3> <p> スマートフォンを開くと、今週決めること、残っている宿題、会議の議題案が並んでいます。思い出すところから始めなくてよい朝です。 </p> </div> <dl> <div> <dt>AIが済ませておくこと</dt> <dd>宿題と予定を整理し、議題案を書く</dd> </div> <div class="me"> <dt>和田様がすること</dt> <dd>先に決める3つを選ぶ</dd> </div> </dl> </div> <div class="day"> <div class="w">水曜<small>会議のあと</small></div> <div> <h3>議事録を、だれも書いていない</h3> <p> 録音から議事録ができ、宿題には担当と期限が付いています。次の会議は、前回決めたことの結果を聞くところから始まります。 </p> </div> <dl> <div> <dt>AIが済ませておくこと</dt> <dd>議事録と、宿題の一覧をつくる</dd> </div> <div class="me"> <dt>和田様がすること</dt> <dd>確かめて、次に進める順番を決める</dd> </div> </dl> </div> <div class="day"> <div class="w">木曜<small>勉強会の前</small></div> <div> <h3>教材が、先にできている</h3> <p> 院内の手順書と研修資料から、教材と確認テストの案ができています。先生方は、伝えたい経験を足すところから始められます。 </p> </div> <dl> <div> <dt>AIが済ませておくこと</dt> <dd>教材と確認テストの案をつくる</dd> </div> <div class="me"> <dt>和田様と指導役の先生がすること</dt> <dd>中身を確かめ、現場の話を足す</dd> </div> </dl> </div> <div class="day"> <div class="w">金曜<small>スタッフとの面談</small></div> <div> <h3>資料より、顔を見て話せる</h3> <p> 氏名を記号に置き換えた面談メモから、評価の言葉と質問の案ができています。準備に追われず、その人に何を伝えるかを考えられます。 </p> </div> <dl> <div> <dt>AIが済ませておくこと</dt> <dd>評価の言葉と質問の案をつくる</dd> </div> <div class="me"> <dt>和田様がすること</dt> <dd>評価を決め、自分の言葉で伝える</dd> </div> </dl> </div> <div class="day"> <div class="w">月の初め<small>幹部との打ち合わせ</small></div> <div> <h3>数字の話が、打ち手から始まる</h3> <p> 売上、来院数、自費率の集計表から、増えた理由と減った理由の案が1枚になっています。数字をそろえるだけで時間が終わることはありません。 </p> </div> <dl> <div> <dt>AIが済ませておくこと</dt> <dd>増減の理由の案をまとめる</dd> </div> <div class="me"> <dt>和田様がすること</dt> <dd>どこに手を打つかを決める</dd> </div> </dl> </div> <div class="day"> <div class="w">休診日の前<small>診療のあと</small></div> <div> <h3>新規プロジェクトのことを、考えている</h3> <p> 市場、競合、採算、そして反対意見まで並んだ1枚を前に、やるか、やらないかを考えます。迷ったら、チャットで鈴木か橋本に声をかけられます。 </p> </div> <dl> <div> <dt>AIが済ませておくこと</dt> <dd>調べて、論点を並べる</dd> </div> <div class="me"> <dt>和田様がすること</dt> <dd>進めるかどうかを決める</dd> </div> </dl> </div> </div> </div> </section>
+<section id="others" class="band"> <div class="wrap"> <h2 class="t"> 「スタッフの幸せが医院の幸せになる」を、仕組みで支える </h2> <p class="intro"> 貴院の求人ページで拝見した言葉です。和田様の時間が空くことは、まわりの方の毎日にも届くと考えています。 </p> <div class="three"> <div> <p class="who">先生方・スタッフの方に</p> <h3>成長を、見ていてもらえる</h3> <p> 評価の言葉が具体的になり、教材はいつでも読み返せます。「７年ステップアップ計画」の道のりに、学ぶ材料がそろっていきます。 </p> </div> <div> <p class="who">患者さんに</p> <h3>納得して、治療を選べる</h3> <p> 治療ごとの説明資料が、読みやすく整います。医学的な正確さと費用を確かめるのも、説明するのも、歯科医師の先生です。 </p> </div> <div> <p class="who">次を担う先生方に</p> <h3>和田様の考え方が、受け継がれる</h3> <p> ６スターの先生は「経営の数字や、管理者としての心構え」を学ばれるとあります。和田様がどう考えて決めたかの記録が、その教材になります。 </p> </div> </div> <div class="vision"> 「関わる方々の豊かで幸せな人生を実現する」<small>貴院のビジョンに、AIの使い方から近づいていく。当社は、そのお手伝いをしたいと考えています。</small> </div> </div> </section>
 <section id="s3"><div class="wrap">
   <h2 class="t"><span style="white-space:nowrap">「決めること」と</span><wbr /><span style="white-space:nowrap">「動かすこと」を、</span><wbr /><span style="white-space:nowrap">2人で支えます</span></h2>
   <p class="intro">経営の相談とAIの操作を、同じ場で進められます。決めたことを、その日のうちに動かし始めるための2人です。</p>
@@ -1404,12 +1462,43 @@ p, dd, li { text-wrap: pretty; }
       <p class="fq">オンライン相談に<b>月2回</b>（毎回）参加</p>
     </div>
   </div>
-  <div class="vision">月2回、各30分のオンライン相談と、<wbr />チャットでの随時のご相談。<small>経営者お一人のための、マンツーマンの伴走です。生成AI活用顧問は、88人の経営者に導入いただいています（2026年9月末現在）。2人の役割分担は当社の案で、ご相談の内容に合わせて変えられます。</small></div>
+  <div class="vision">月2回、各30分のオンライン相談と、<wbr />チャットでの随時のご相談。<small>経営者お一人のための、マンツーマンの伴走です。2人の役割分担は当社の案で、ご相談の内容に合わせて変えられます。</small></div>
+  <div class="how two"><div><h3 class="sub0">30分の使い方　<span class="tag">当社の案</span></h3><div class="mins"> <div> <b>10<small>分</small></b>いま困っている仕事をうかがう </div> <div> <b>15<small>分</small></b>その仕事を、その場で一緒に動かす </div> <div> <b>5<small>分</small></b>次回までに試すことを、1つ決める </div> </div></div>
+  <div><h3 class="sub0">回のあいだの、チャット相談</h3><div class="chat"> <span class="smp">見本（内容は架空です）</span> <p class="b me">水曜の会議、何から話せばいいかな</p> <p class="b ai"> 前回の宿題が2件残っています。その確認から始めて、医院コラムの担当決め、来月の勉強会の順ではいかがでしょうか。議題案にしておきます。 </p> <p class="b me"> お願い。あと新規プロジェクトの件、反対する立場で3つ挙げて </p> <p class="b ai"> ①人の手当て　②採算が合うまでの期間　③診療への影響、の3つです。それぞれの確かめ方も添えて、1枚にまとめます。 </p> <p class="cap">話しかける言葉は、いまと同じで大丈夫です。</p> </div></div></div>
+</div></section>
+
+<section id="rec" class="rec"><div class="wrap">
+  <h2 class="t">株式会社コミクスの<wbr />取引実績</h2>
+  <p class="intro">2007年9月の設立以来、企業の成長を支援してきました。セミナーの受講者は35,000人を超えています（2026年9月30日現在）。和田様の顧問も、鈴木と橋本が直接務めます。</p>
+  <dl class="recs">
+    <div class="main"><dt>取引実績</dt><dd><b>1,870</b><span>社</span></dd><dd class="at">2026年11月末現在</dd></div>
+    <div><dt>生成AI活用のご支援</dt><dd><b>304</b><span>社</span></dd><dd class="at">2026年10月末現在</dd></div>
+    <div><dt>生成AI活用顧問を導入した経営者</dt><dd><b>88</b><span>人</span></dd><dd class="at">2026年9月末現在</dd></div>
+  </dl>
+  <div class="recx">
+    <div><h3>自社で先に試した結果です</h3>
+      <dl class="rl">
+        <div><dt>15.4人分</dt><dd>代表1人の生産能力。1週間の成果物689件を人手に換算すると759.8時間、実際に使った時間は49.5時間でした（2026年7月29日〜8月5日）。</dd></div>
+        <div><dt>受注20件</dt><dd>1か月に、67社分の提案・診断資料を165本作成しました。送付37、商談26、受注20でした（2026年7月18日〜8月18日）。</dd></div>
+        <div><dt>215記事</dt><dd>2か月で公開した記事です。記事経由のお問い合わせは84件でした（2026年8〜9月）。</dd></div>
+        <div><dt>165の手順書</dt><dd>くり返す仕事は型にし、AIの担当役31、自動実行15本とあわせて動かしています（2026年8月18日時点）。</dd></div>
+      </dl></div>
+    <div><h3>ご支援先での効果</h3>
+      <dl class="rl">
+        <div><dt>40〜60％</dt><dd>業務時間の削減</dd></div>
+        <div><dt>75％</dt><dd>提案書、報告書など、資料作成の短縮</dd></div>
+        <div><dt>80％</dt><dd>返信の下書きなど、メール対応の削減</dd></div>
+      </dl>
+      <p class="asm">上の3つの割合は「生成AI活用顧問 サービス概要」（2026年4月29日）の記載です。業種・規模・測り方はご支援先ごとに異なり、同じ結果を保証するものではありません。</p></div>
+  </div>
 </div></section>
 
 <section id="s4" class="band"><div class="wrap">
-  <h2 class="t">最初の3か月、全6回でここまで進めます</h2>
-  <p class="intro"><span class="tag">当社の案</span>1回30分で扱うことを絞って進めます。順番は、和田様のお困りごとに合わせて入れ替えます。</p>
+  <h2 class="t">12か月の歩み</h2>
+  <p class="intro"><span class="tag">当社の案</span>順番は、和田様のお困りごとに合わせて入れ替えます。</p>
+  <ol class="steps"> <li> <span class="m">1か月目</span> <h3>安心して使える</h3> <p> 情報の線引きの表をつくり、いちばん困っている仕事を1つ、型にします。 </p> <p class="st"> <small>このころの和田様</small>「これは入れていいのか」と迷わない </p> </li> <li> <span class="m">2〜4か月目</span> <h3>会議と教材が、手を離れる</h3> <p> 会議の議事録と宿題管理、勤務医・衛生士の教材、新規事業の調査・論点整理。 </p> <p class="st"> <small>このころの和田様</small>会議の前日に、慌てない </p> </li> <li> <span class="m">5〜9か月目</span> <h3>マネジメントが、軽くなる</h3> <p> 評価・面談の準備、経営数字の月次分析、不動産部門の定型業務。 </p> <p class="st"> <small>このころの和田様</small>面談が、話すための時間になる </p> </li> <li> <span class="m">10〜12か月目</span> <h3>次の型を、自分でつくれる</h3> <p> 型を見直し、スタッフの方にも広げます。当社がいなくても続けられる形に整えます。 </p> <p class="st"> <small>このころの和田様</small>未来を考える時間が、毎週ある </p> </li> </ol>
+  <h3 class="sub">最初の3か月、全6回でここまで進めます</h3>
+  <p class="intro" style="margin-top: 8px">1回30分で扱うことを、絞って進めます。</p>
   <ol class="six">
     <li><div class="n"><b>第1回</b><span>1か月目</span><em>鈴木・橋本</em></div><div><h3>出発点を決め、線引きを始める</h3><p>7つの課題に、和田様が点を付けます。AIの設定を確かめ、情報の3区分表をつくり始めます。</p></div><p class="rs"><small>手元に残るもの</small>満足度の出発点、3区分表のたたき台</p></li>
     <li><div class="n"><b>第2回</b><span>1か月目</span><em>橋本</em></div><div><h3>最初の型を、1つつくる</h3><p>いちばん困っている仕事を1つ選び、画面を見ながら一緒に動かします。</p></div><p class="rs"><small>手元に残るもの</small>次の日から使える、最初の型</p></li>
@@ -1418,7 +1507,7 @@ p, dd, li { text-wrap: pretty; }
     <li><div class="n"><b>第5回</b><span>3か月目</span><em>橋本</em></div><div><h3>教材を、1本つくる</h3><p>次の勉強会を題材に、教材と確認テストの案をつくります。</p></div><p class="rs"><small>手元に残るもの</small>教材と確認テストの型</p></li>
     <li><div class="n"><b>第6回</b><span>3か月目</span><em>鈴木・橋本</em></div><div><h3>点を付け直し、次を決める</h3><p>第1回と同じ7つの課題に、もう一度点を付けます。続けるもの、やめるもの、次に取り組むものを選びます。</p></div><p class="rs"><small>手元に残るもの</small>満足度の変化、次の3か月の計画</p></li>
   </ol>
-  <p class="asm" style="margin-top: 22px">不動産部門は、回のあいだに作業の一覧をつくり、4か月目以降に形にしていきます。評価・面談の準備と、経営数字の月次の分析も、4か月目以降に進めます。</p>
+  <p class="asm" style="margin-top: 22px">不動産部門は、回のあいだに作業の一覧をつくり、5か月目以降に形にしていきます。評価・面談の準備と、経営数字の月次の分析も、5か月目以降に進めます。</p>
 </div></section>
 
 <section id="s5"><div class="wrap">
@@ -1437,6 +1526,67 @@ p, dd, li { text-wrap: pretty; }
   <p class="asm" style="margin-top: 18px">点はこの画面の中だけで計算し、どこにも送られません。ページを閉じると消えます。</p>
 </div></section>
 
+<section id="work" class="band"><div class="wrap">
+  <h2 class="t">医院の仕事は、<wbr />どこまでAIに任せられるか</h2>
+  <p class="intro"><span class="tag">当社の推定</span>貴院の業務を18に分けました。業務の内訳は、公開情報と、歯科医院の一般的な業務の流れからの推定です。違うところは、オンライン商談でお知らせください。</p>
+  <div class="tri"><div><b>5</b><span>AIに任せる業務</span></div><div><b>8</b><span>AIと人で進める業務</span></div><div><b>5</b><span>人が担い続ける業務</span></div></div>
+  <h3 class="sub">手を付ける順番</h3>
+  <div class="levers"> <div> <h4>すぐに始める</h4> <p>自費治療の説明資料、新規事業の調査・論点整理、サイト・コラムの更新、会議の議事録と宿題管理、勤務医・衛生士の教材。</p> </div> <div> <h4>次に取り組む</h4> <p>問い合わせの一次対応、定期検診の再来院案内、経営数字の月次分析、評価・面談の準備、不動産部門の定型業務、求人票・応募者対応。</p> </div> <div> <h4>規程を整えてから</h4> <p>診療・訪問記録の下書き、材料・在庫の発注管理。患者さんの情報やデータの連携が関わるため、院内の規程と投資対効果を確かめながら、段階的に進めます。</p> </div> </div>
+  <details class="dt"><summary><span class="n">AIに任せる業務</span><span class="c">5業務</span></summary><table class="ba"> <thead> <tr> <th>業務</th> <th>AIの使い方</th> <th>優先度</th> </tr> </thead> <tbody> <tr> <th><span>1</span>会議の議事録と宿題管理</th> <td class="ai" data-l="AIの使い方"> 会議の録音を文字起こしし、議事録・宿題の一覧・次回の議題案に、AIが自動で整える。 </td> <td class="hm" data-l="優先度">5</td> </tr> <tr> <th><span>2</span>問い合わせの一次対応</th> <td class="ai" data-l="AIの使い方"> 診療時間・料金・持ち物・託児などの決まった質問に、公式LINEとサイトでAIが自動で答える。痛みや急患は、必ず電話へつなぐ。 </td> <td class="hm" data-l="優先度">4</td> </tr> <tr> <th><span>3</span>定期検診の再来院案内</th> <td class="ai" data-l="AIの使い方"> 予約のデータから、来院の間隔が空いた方を自動で抽出し、半年ごとの検診のご案内を配信する。予約システムとの連携が前提。 </td> <td class="hm" data-l="優先度">4</td> </tr> <tr> <th><span>4</span>不動産部門の定型業務</th> <td class="ai" data-l="AIの使い方"> 定型の作業を一覧にし、書類の作成と転記を自動化する。対象はうかがって決める（点数は仮置き）。 </td> <td class="hm" data-l="優先度">3</td> </tr> <tr> <th><span>5</span>材料・在庫の発注管理</th> <td class="ai" data-l="AIの使い方"> 使用量と在庫の表から発注の目安を出し、担当者へ自動で知らせる。使用量を記録する仕組みが先。 </td> <td class="hm" data-l="優先度">0</td> </tr> </tbody> </table></details>
+  <details class="dt"><summary><span class="n">AIと人で進める業務</span><span class="c">8業務</span></summary><p class="dl">AIの役割は、下書きと整理までです。医学的な判断、評価、伝え方は、歯科医師と理事長が決めます。</p><table class="ba"> <thead> <tr> <th>業務</th> <th>役割分担（AI／人）</th> <th>優先度・補足</th> </tr> </thead> <tbody> <tr> <th><span>1</span>自費治療の説明資料</th> <td class="ai" data-l="役割分担（AI／人）"> AI：治療別の説明資料のひな形をつくる<br />人：歯科医師が医学的な正確さと費用を確かめて確定 </td> <td class="hm" data-l="優先度・補足"> 8（患者さんの情報を入れずに始められる） </td> </tr> <tr> <th><span>2</span>新規事業の調査・論点整理</th> <td class="ai" data-l="役割分担（AI／人）"> AI：市場・競合・採算の論点を整理する<br />人：理事長が、進めるかどうかを判断 </td> <td class="hm" data-l="優先度・補足"> 7（やりたいこととして挙げておられる領域） </td> </tr> <tr> <th><span>3</span>サイト・コラムの更新</th> <td class="ai" data-l="役割分担（AI／人）"> AI：コラムの下書きと、料金・診療時間などの表記の点検<br />人：院長が医療広告の決まりに沿って確定 </td> <td class="hm" data-l="優先度・補足">7</td> </tr> <tr> <th><span>4</span>勤務医・衛生士の教材</th> <td class="ai" data-l="役割分担（AI／人）"> AI：院内の手順書と研修資料から、教材と確認テストの案をつくる<br />人：指導役が監修 </td> <td class="hm" data-l="優先度・補足"> 5（すでに勤務医教育にお使いの領域） </td> </tr> <tr> <th><span>5</span>経営数字の月次分析</th> <td class="ai" data-l="役割分担（AI／人）"> AI：会計と診療実績の集計表から、増減の理由の案をつくる<br />人：理事長と幹部が対策を決める </td> <td class="hm" data-l="優先度・補足"> 4（すでにお使いの領域） </td> </tr> <tr> <th><span>6</span>評価・面談の準備</th> <td class="ai" data-l="役割分担（AI／人）"> AI：面談のメモから、評価コメントと質問の案をつくる<br />人：理事長が決めて伝える </td> <td class="hm" data-l="優先度・補足"> 4（情報の線引きが前提） </td> </tr> <tr> <th><span>7</span>求人票・応募者対応</th> <td class="ai" data-l="役割分担（AI／人）"> AI：職種別の求人票と、応募された方への連絡文を下書きする<br />人：採用担当が仕上げる </td> <td class="hm" data-l="優先度・補足">3</td> </tr> <tr> <th><span>8</span>診療・訪問記録の下書き</th> <td class="ai" data-l="役割分担（AI／人）"> AI：診療中の音声から、記録の下書きをつくる<br />人：歯科医師・歯科衛生士が確かめて確定 </td> <td class="hm" data-l="優先度・補足"> 1（院内の規程づくりが先） </td> </tr> </tbody> </table></details>
+  <details class="dt"><summary><span class="n">人が担い続ける業務</span><span class="c">5業務</span></summary><div class="keep k5"> <div> <b>診断・治療方針の決定と治療</b> <p> 歯科医師が責任を持つ医療行為です。AIは、資料や記録の準備までにとどめます。 </p> </div> <div> <b>自費治療の最終説明と同意</b> <p> 患者さんの不安をくみ取り、納得して選んでいただく場面は、信頼がすべての土台です。 </p> </div> <div> <b>新規事業・投資の経営判断</b> <p> 結果の責任が理事長ご本人にあります。AIは、判断材料の整理までです。 </p> </div> <div> <b>採用・評価の決定と幹部の育成</b> <p>人を見極め、動機づける判断は、人が責任を持って伝えます。</p> </div> <div> <b>医療事故・苦情への最終対応</b> <p>医療安全と責任に関わる判断は、AIに渡しません。</p> </div> </div></details>
+  <p class="asm" style="margin-top: 18px">優先度は「売上インパクト × 2 − 実装難易度」で当社が採点しました。「業務AIトリアージ」（2026年12月10日作成）と同じ内容です。</p>
+</div></section>
+
+<section id="safe"><div class="wrap">
+  <h2 class="t">情報漏洩を防ぐ、<wbr />3つの線引き</h2>
+  <p class="intro"><span class="tag">たたき台</span>「使うか、使わないか」の二択にせず、情報を3つに分けると、迷わず使える範囲が広がります。貴院の規程に合わせて、一緒に仕上げます。</p>
+  <div class="tw"><table class="ba"> <thead> <tr> <th>区分</th> <th>当てはまるもの</th> <th>AIに入れるときの扱い</th> <th>人が守ること</th> </tr> </thead> <tbody> <tr> <th><span>1</span>入れない</th> <td class="now" data-l="当てはまるもの"> 患者さんの氏名・連絡先・病歴。診療録、問診票、レントゲンや口腔内の画像。スタッフの氏名が入った評価や給与の資料。 </td> <td class="ai" data-l="AIに入れるときの扱い"> AIには入力しない。院内の承認された保管先に置いたままにする。 </td> <td class="hm" data-l="人が守ること"> 「迷ったら入れない」の徹底 </td> </tr> <tr> <th><span>2</span>加工して入れる</th> <td class="now" data-l="当てはまるもの"> 氏名を記号に置き換えた面談のメモ。個人が分からない形にした売上・来院数などの集計表。取引先の名前を伏せた見積や資料。 </td> <td class="ai" data-l="AIに入れるときの扱い"> 氏名・日付・取引先を記号に置き換えてから入れる。出力を戻すときに、元の資料と突き合わせる。 </td> <td class="hm" data-l="人が守ること"> 置き換えの手順と、戻したあとの事実確認 </td> </tr> <tr> <th><span>3</span>そのまま入れてよい</th> <td class="now" data-l="当てはまるもの"> 公開済みのサイト・コラム・求人の文面。公的な統計や制度の公開資料。個人の情報を含まない院内の手順書。 </td> <td class="ai" data-l="AIに入れるときの扱い"> そのまま使う。調査・構成案・下書きに向く。 </td> <td class="hm" data-l="人が守ること"> 出典の確認と、公開前の読み直し </td> </tr> </tbody> </table></div>
+  <h3 class="sub">あわせて決める、4つの基準</h3>
+  <ol class="four">
+    <li><b>ツールと設定</b>入力がAIの学習に使われない設定・プランかを確かめます。個人の無料アカウントには、業務の情報を入れません。</li>
+    <li><b>情報の規程</b>個人情報の取り扱いの規程に沿って、入れてよい資料と入れない資料を分けます。</li>
+    <li><b>伏せる担当</b>入れる前に伏せる、置き換える手順を、誰が、どの順で行うかを決めます。</li>
+    <li><b>出力の確認</b>説明資料、コラム、評価の言葉は、AIは下書きまで。外に出す前に、人が確かめます。</li>
+  </ol>
+  <p class="asm" style="margin-top: 18px">一般的な考え方で、法的・医療上の助言ではありません。最終判断は、貴院と、貴院の顧問の専門家にお願いします。この表を使えば漏洩を防げると約束するものではありません。</p>
+</div></section>
+
+<section id="menu" class="band"><div class="wrap">
+  <h2 class="t">ご支援できる、<wbr />19の取り組み</h2>
+  <p class="intro">4つの領域に分けました。押すと、取り組みの内容と、人が担うことが開きます。「最初に効く」は、成果が早く見えると当社が考える3つです。</p>
+  <div class="dts"><details class="dt"><summary><span class="k">A</span><span class="n">安全の土台</span><span class="c">4項目</span></summary><div class="cards"> <div class="card first"> <span class="id">A1</span><span class="star">最初に効く</span> <h3>AIに渡す情報の「3区分表」をつくる</h3> <p> <span class="lbl">事前アンケート</span>患者さんの情報、スタッフの評価、経営の数字を、「入れない」「加工して入れる」「そのまま入れてよい」に分け、1枚の表にします。すでに人事評価にもお使いとのことですので、情報の3区分表のたたき台を、まずそこから実際の資料に合わせて仕上げます。 </p> <dl> <dt>当社のやり方</dt> <dd> 鍵やパスワードなどの機密の値は、AIが読めない設定にしたうえで運用しています。 </dd> <dt class="fee">ご支援の形</dt> <dd>生成AI活用顧問、または支援パック。最初に行います。</dd> <dt class="h">人が担う</dt> <dd>どの情報を入れないかの最終判断。</dd> </dl> </div> <div class="card"> <span class="id">A2</span> <h3>ツールと契約プランの選び方</h3> <p> <span class="lbl">事前アンケート</span>お使いのAIツールと契約プランについて、入力がAIの学習に使われない設定かを確かめます。個人の契約と医院の契約をどう分けるか、院内でどこまで広げるかもあわせて決めます。 </p> <dl> <dt>当社のやり方</dt> <dd> 権限、秘密情報、バックアップ、自動実行、AIの利用料、環境の変化の6項目を定期的に確かめています。 </dd> <dt class="fee">ご支援の形</dt> <dd> 生成AI活用顧問。ご支援の満了後は、AI点検整備プランで継続できます。 </dd> <dt class="h">人が担う</dt> <dd>契約するツールとプランの決定。</dd> </dl> </div> <div class="card"> <span class="id">A3</span> <h3>患者さんとスタッフに伝える「AI利用の方針」文案</h3> <p> <span class="lbl">当社の推定</span>どの作業にAIを使い、どの情報は入れないかを、患者さんとスタッフに伝える文案にします。院内の掲示や、個人情報の取り扱いの記載と食い違いがないかも確かめます。 </p> <dl> <dt class="fee">ご支援の形</dt> <dd>生成AI活用顧問。</dd> <dt class="h">人が担う</dt> <dd>方針の決定と、患者さん・スタッフへの説明。</dd> </dl> </div> <div class="card"> <span class="id">A4</span> <h3>AIの出力を外に出す前の確認手順</h3> <p> <span class="lbl">当社の推定</span>説明資料、医院コラム、求人票、評価コメントを、だれが何を見て確かめてから外に出すかを手順にします。やり直しの回数と、AIを止める条件も決めておきます。 </p> <dl> <dt>当社のやり方</dt> <dd> 社外への送信は、対話の中で人が確認してから行っています。 </dd> <dt class="fee">ご支援の形</dt> <dd>生成AI活用顧問、またはコックピット。</dd> <dt class="h">人が担う</dt> <dd>医学的な正確さと、表現の最終確認。</dd> </dl> </div> </div></details>
+<details class="dt"><summary><span class="k">B</span><span class="n">理事長ご自身のAIスキルアップ</span><span class="c">5項目</span></summary><div class="cards"> <div class="card first"> <span class="id">B1</span><span class="star">最初に効く</span> <h3>毎日のチャットを、仕上がる「型」に変える</h3> <p> <span class="lbl">事前アンケート</span>毎日の壁打ちや調べ物で出た答えを、その場で資料・表・手順書の形に仕上げるところまで進めます。くり返す相談から1つ選び、次からは短い一言で同じ品質が出る型にします。 </p> <dl> <dt>当社の実績</dt> <dd> 手順書165本を運用し、くり返す仕事は型にして使っています（2026年8月18日時点）。 </dd> <dt class="fee">ご支援の形</dt> <dd>生成AI活用顧問。</dd> <dt class="h">人が担う</dt> <dd>何を相談し、どの答えを採るかの判断。</dd> </dl> </div> <div class="card"> <span class="id">B2</span> <h3>AIへの頼み方（プロンプト）を、毎回考えなくてよくする</h3> <p> <span class="lbl">事前アンケート</span>「指示（プロンプト）に自信がない」には、うまい書き方を覚えるより、貴院の前提と役割を書いた1枚を先に渡す方法をおすすめします。理念、体制、言葉づかいを一度書いておけば、毎回の指示は短くて済みます。 </p> <dl> <dt class="fee">ご支援の形</dt> <dd>生成AI活用顧問。</dd> <dt class="h">人が担う</dt> <dd>理念と前提を、ご自身の言葉で決めること。</dd> </dl> </div> <div class="card"> <span class="id">B3</span> <h3>新規プロジェクトの調査と論点整理</h3> <p> <span class="lbl">事前アンケート</span>市場調査や競合分析、技術アイデアの比較を、AIが出典つきで集め、賛成と反対の両方の論点に整理します。着想から検討に入るまでの時間を縮めます。 </p> <dl> <dt>当社のやり方</dt> <dd> 面談の前日に、お相手の公開情報と事前のご回答を1枚にまとめています。 </dd> <dt class="fee">ご支援の形</dt> <dd>生成AI活用顧問。</dd> <dt class="h">人が担う</dt> <dd>出典の確認と、進めるかどうかの決定。</dd> </dl> </div> <div class="card"> <span class="id">B4</span> <h3>「未来の意思決定」の材料を、1枚にまとめる</h3> <p> <span class="lbl">事前アンケート</span>数字、調べたこと、これまでの判断の経緯を、決めるための1枚に整えます。前提を変えた場合の比較も並べ、期待されている「意思決定の確実性向上」につなげます。 </p> <dl> <dt class="fee">ご支援の形</dt> <dd>コックピット、または生成AI活用顧問。</dd> <dt class="h">人が担う</dt> <dd>最終の意思決定。</dd> </dl> </div> <div class="card"> <span class="id">B5</span> <h3>タスクの優先順位と、リマインドの自動化</h3> <p> <span class="lbl">事前アンケート</span>診療と経営で散らばるタスクをAIが1か所に集め、今日やること、人に任せること、後でよいことの案を出します。期限が近いものは、決まった時刻に知らせます。 </p> <dl> <dt class="fee">ご支援の形</dt> <dd>生成AI活用顧問。</dd> <dt class="h">人が担う</dt> <dd>優先順位の決定と、任せる相手の判断。</dd> </dl> </div> </div></details>
+<details class="dt"><summary><span class="k">C</span><span class="n">マネジメントと教育</span><span class="c">5項目</span></summary><div class="cards"> <div class="card first"> <span class="id">C1</span><span class="star">最初に効く</span> <h3>会議の議題案・議事録・宿題管理</h3> <p> <span class="lbl">事前アンケート</span>会議や勉強会の前に議題の案を、終わったあとに議事録と宿題の一覧を、AIが整えます。前回の宿題が次の議題に自動で載るようにし、確認と催促の手間を減らします。 </p> <dl> <dt>当社のやり方</dt> <dd> 面談のあとは、記録から議事録と、お礼・確認の文面の下書きを当日中に用意しています。 </dd> <dt class="fee">ご支援の形</dt> <dd>生成AI活用顧問、または支援パック。</dd> <dt class="h">人が担う</dt> <dd>決定事項の確認と、担当の割り当て。</dd> </dl> </div> <div class="card"> <span class="id">C2</span> <h3>人事評価と面談の準備</h3> <p> <span class="lbl">事前アンケート</span>氏名を記号に置き換えた面談メモから、評価コメントの案と、次の面談で聞く質問の案をつくります。スター制度の各段階の基準に照らし、伝え方のばらつきを減らします。 </p> <dl> <dt class="fee">ご支援の形</dt> <dd>生成AI活用顧問、または幹部向け強化。</dd> <dt class="h">人が担う</dt> <dd>評価の決定と、本人に伝えること。</dd> </dl> </div> <div class="card"> <span class="id">C3</span> <h3>勤務医・衛生士の教材と、研究データの整理</h3> <p> <span class="lbl">事前アンケート</span>院内の手順書や勉強会の資料から、教材と確認テストの案をつくります。研究データは、個人が分からない形にしたうえで、集計と図表の下書きまで行います。 </p> <dl> <dt class="fee">ご支援の形</dt> <dd>支援パック、または生成AI活用顧問。</dd> <dt class="h">人が担う</dt> <dd>指導役の監修と、研究の結論。</dd> </dl> </div> <div class="card"> <span class="id">C4</span> <h3>経営数字の月次分析</h3> <p> <span class="lbl">事前アンケート</span>会計と診療実績の集計表を毎月同じ手順で読み込ませ、増減の理由の案と、確かめるべき点を出します。すでにチャットで行っておられる分析を、毎月そろった形で続けられるようにします。 </p> <dl> <dt class="fee">ご支援の形</dt> <dd>コックピット、または生成AI活用顧問。</dd> <dt class="h">人が担う</dt> <dd>数字の読み解きと、打ち手の決定。</dd> </dl> </div> <div class="card"> <span class="id">C5</span> <h3>求人票と、応募された方への連絡文</h3> <p> <span class="lbl">公開情報</span>貴院サイトで募集中の歯科医師・歯科衛生士などの求人票と、応募された方への連絡文をAIが下書きします。教育の取り組みや働き方を、職種ごとに伝わる言葉へ整えます。 </p> <dl> <dt class="fee">ご支援の形</dt> <dd>支援パック。</dd> <dt class="h">人が担う</dt> <dd>応募された方とのやり取りと、採否の決定。</dd> </dl> </div> </div></details>
+<details class="dt"><summary><span class="k">D</span><span class="n">診療を支える業務と、不動産部門</span><span class="c">5項目</span></summary><div class="cards"> <div class="card"> <span class="id">D1</span> <h3>自費治療の説明資料</h3> <p> <span class="lbl">当社の推定</span>インプラントや矯正などの治療別に、選択肢・費用・通院回数・注意点をそろえた説明資料のひな形をつくります。患者さんの情報を入れずに始められます。 </p> <dl> <dt>当社の実績</dt> <dd> 1か月で、提案・診断資料165本（67社分）を作成しました（2026年7月18日〜8月18日）。 </dd> <dt class="fee">ご支援の形</dt> <dd>支援パック、または生成AI活用顧問。</dd> <dt class="h">人が担う</dt> <dd>医学的な正確さの確認と、患者さんへの説明。</dd> </dl> </div> <div class="card"> <span class="id">D2</span> <h3>医院コラム・サイトの更新</h3> <p> <span class="lbl">公開情報</span>貴院サイトの医院コラムの下書きをAIがつくり、SNS用の文面にも広げます。料金や診療時間の表記がページごとにそろっているかの点検も行えます。 </p> <dl> <dt>当社の実績</dt> <dd> 2か月で215記事を公開。記事経由のお問い合わせは84件（2026年8〜9月）。 </dd> <dt class="fee">ご支援の形</dt> <dd>支援パック、または生成AI活用顧問。</dd> <dt class="h">人が担う</dt> <dd>内容の監修と、医療広告の決まりに沿った確定。</dd> </dl> </div> <div class="card"> <span class="id">D3</span> <h3>問い合わせの一次対応</h3> <p> <span class="lbl">当社の推定</span>診療時間・料金・持ち物などの決まった質問に、LINEやサイトで自動で答え、受付の負担を軽くします。痛みや急患、症状の相談は、必ず人につなぐ設計にします。 </p> <dl> <dt class="fee">ご支援の形</dt> <dd> 支援パック（スタンダード）、または社内FDE育成プログラム。 </dd> <dt class="h">人が担う</dt> <dd>症状の相談への対応と、回答内容の監修。</dd> </dl> </div> <div class="card"> <span class="id">D4</span> <h3>定期検診の再来院のご案内</h3> <p> <span class="lbl">公開情報</span>補償制度の条件にある「半年に１回のメンテナンス」に合わせ、来院の間隔が空いた方へのご案内を自動化します。予約のデータとの連携が前提なので、順番は後ろに置きます。 </p> <dl> <dt class="fee">ご支援の形</dt> <dd> 支援パック（スタンダード）、または社内FDE育成プログラム。 </dd> <dt class="h">人が担う</dt> <dd>ご案内する方の確認と、配信の承認。</dd> </dl> </div> <div class="card"> <span class="id">D5</span> <h3>不動産部門の定型業務の自動化</h3> <p> <span class="lbl">事前アンケート</span>不動産部門の作業を一覧にし、くり返しの多い書類づくりや転記から自動化の順番を決めます。作業の内容は公開情報からは分からないため、うかがって組み立てます。 </p> <dl> <dt class="fee">ご支援の形</dt> <dd>支援パック、または社内FDE育成プログラム。</dd> <dt class="h">人が担う</dt> <dd>契約や金額の判断と、最終確認。</dd> </dl> </div> </div></details></div>
+</div></section>
+
+<section id="fee"><div class="wrap">
+  <h2 class="t">費用</h2>
+  <p class="intro">和田様にまずご案内したいのは、生成AI活用顧問です。</p>
+  <div class="fee"> <div class="price" style="background: #fff"> <p>月払い</p> <p class="p">月額20万円<small> × 12か月</small></p> <p>計240万円（税別）</p> <hr /> <p>年間一括払い</p> <p class="p2"> 220万円<small style="font-size: 17px">（税別）</small> </p> <p>1か月分、お得になります。</p> <hr /> <p>経営者1名・12か月のご契約です。</p> </div> <div class="calc"> <h3>和田様の1時間で、考えてみる</h3> <label for="h">和田様の1時間を、いくらと見るか<output id="oh" for="h">10,000<small>円</small></output></label> <input type="range" id="h" min="5000" max="30000" step="1000" value="10000" /> <p class="r"> 1営業日に<b id="rm">60</b>分戻れば、<br />月々の費用と同じ額です。 </p> <p class="asm"> 月額20万円を1時間あたりの金額で割り、月20営業日で割った計算です（月<span id="rt">20</span>時間）。1万円は当社が置いた仮の金額です。つまみを動かして、和田様の感覚に合わせてください。この時間が必ず戻るとお約束するものではありません。 </p> </div> </div>
+  <div class="calc sim">
+    <h3>生まれる時間を、試算してみる</h3>
+    <div class="simg"><div>
+    <label for="i_n">1か月の「書く仕事」の件数<output id="o_n" for="i_n">60<small>件</small></output></label><input type="range" id="i_n" min="10" max="300" step="10" value="60" />
+    <label for="i_m">1件あたりの時間<output id="o_m" for="i_m">40<small>分</small></output></label><input type="range" id="i_m" min="10" max="120" step="5" value="40" />
+    <label for="i_r">AIに回す割合<output id="o_r" for="i_r">60<small>％</small></output></label><input type="range" id="i_r" min="0" max="90" step="5" value="60" />
+    </div><div>
+    <p class="r">毎月<b id="sv">24</b>時間、<br />1年で<b id="sy">288</b>時間が生まれます。</p>
+    <p class="asm">件数 × 1件の時間 × AIに回す割合の計算です。初期値は当社が置いた仮定で、貴院の実数ではありません。AIの出力を確かめる時間と、AIの利用料は含みません。成果を保証するものではありません。</p>
+    </div></div>
+  </div>
+  <details class="dt"><summary><span class="n">ご支援メニューと費用の一覧</span><span class="c">全7種</span></summary><div class="tw"><table class="ba fee2"><thead><tr><th>メニュー</th><th>内容</th><th>費用（税別）</th></tr></thead><tbody>
+<tr><th>生成AI活用顧問<small>経営者ご本人・年間契約</small></th><td data-l="内容">CEO鈴木章裕とCIO橋本剛によるマンツーマンの伴走。月2回・各30分のオンライン相談と、チャットでの随時のご相談。最適なAIの選定・導入、実務での活用、効果測定と改善を続けます。</td><td class="p" data-l="費用（税別）">月額20万円 × 12か月<br />（年間一括の場合 220万円）</td></tr>
+<tr><th>幹部向け強化<small>生成AI活用顧問のご受講企業さま限定</small></th><td data-l="内容">幹部4名に1年間伴走します。4名合同セッション 月2回・各60分（CIOが毎回、CEOが月1回）と、4名それぞれへの24時間のチャット相談。</td><td class="p" data-l="費用（税別）">月額30万円 × 12か月＝年額360万円<br />（1名あたり月7.5万円）<small>1年ごとの更新。4名合同セッション 月2回・各60分、CIOが毎回・CEOが月1回、4名それぞれに24時間のチャット相談。</small></td></tr>
+<tr><th>AI経営・マーケティングコックピット<small>集中構築3か月＋伴走9か月</small></th><td data-l="内容">ご本人の手で、AIの環境と、判断に使う画面をつくります。到達目標は「生産性の実測5倍」（目標であり、成果保証ではありません）。</td><td class="p" data-l="費用（税別）">初年度480万円<br />一括払いの場合 400万円<small>1名あたり。集中構築3か月＋伴走9か月。生産性の実測5倍は到達目標で、成果保証ではありません。</small></td></tr>
+<tr><th>生成AI活用支援パック<small>ベーシック（共同実施型）／スタンダード（BPO型）</small></th><td data-l="内容">業務の改善が対象です。ベーシックは、業務の棚卸し・活用のレクチャー・自動化のご支援。スタンダードは、それに加えてシステム連携・カスタム開発まで行います。4名さままで・当社の稼働は月10時間まで・6か月。</td><td class="p" data-l="費用（税別）"><b>ベーシック（共同実施型）</b>月額20万円（6か月 120万円）<br><b>スタンダード（BPO型）</b>月額50万円（6か月 300万円）</td></tr>
+<tr><th>社内FDE育成プログラム<small>6か月（24週）・1社3名まで</small></th><td data-l="内容">業務をよく知る社員3名が、AIの仕組みを作り、動かし、数字で経営に報告できるようになるまで育てます（FDE＝現場に入り、業務に合わせてAIの仕組みを作り、動かす人材）。合同セッション全18回（前半は週1回60分、後半は隔週60分）、本番に入れる前のレビュー（月4件まで）、全期間のチャット相談。12週目の中間発表と24週目の修了審査には経営者が同席します。修了までに1人3本・計9本の動く仕組みを作ります。全員の修了や、削減時間などの成果を保証するものではありません。</td><td class="p" data-l="費用（税別）">月額60万円 × 6か月＝360万円<br />（一括払いの場合 300万円）<small>6か月（24週）・1社3名まで。4名以上（最大6名）は個別にご相談ください。AIツールの利用料は別途実費です。</small></td></tr>
+<tr><th>AI営業推進室<small>12か月の継続支援</small></th><td data-l="内容">商談創出（記事・プレスリリース・AI検索対策・決裁者のご紹介）、営業育成（初期3か月の実践研修と、月2回の商談分析）、成果計測（毎週の集計と月1回の経営会議）。商談・受注・売上などの成果を保証するものではありません。</td><td class="p" data-l="費用（税別）">月額100万円（年間 1,200万円）<small>12か月契約。初期研修は最大10名さま。</small></td></tr>
+<tr><th>AI点検整備プラン<small>ご支援の満了・卒業後の方向け</small></th><td data-l="内容">ご自身で使うAI環境の月次点検、止まったときのご相談、本番に入れる前のレビュー、四半期ごとの成果報告。</td><td class="p" data-l="費用（税別）">年額120万円（月換算10万円）<small>年額一括・1年ごとに更新。顧問・コックピット・支援パックの満了後。</small></td></tr>
+  </tbody></table></div></details>
+</div></section>
+
 <section id="s6" class="band"><div class="wrap">
   <h2 class="t">始める前に、お伝えしておくこと</h2>
   <div class="hon">
@@ -1449,8 +1599,9 @@ p, dd, li { text-wrap: pretty; }
 <section id="s7" class="pick"><div class="wrap">
   <h2 class="t">7つの課題から、1つだけ教えてください</h2>
   <p class="ask">いちばん先に軽くしたいものは、<wbr /><span style="white-space:nowrap">どれですか。</span></p>
-  <p class="l" style="margin-top: 18px">お選びいただいた課題を題材に、鈴木がオンラインで、実際に動かしながらご説明します。使うのは、患者さんの情報を含まない材料だけです。続けるかどうかは、ご覧になってからお決めください。</p>
-  <p style="margin-top: 28px"><a class="btn" href="https://comix.eeasy.jp/suzuki/online">30分オンライン面談の日時を選ぶ</a></p>
+  <p class="l" style="margin-top: 18px">お選びいただいた課題を題材に、鈴木がZoomのオンライン商談で、実際に動かしながら詳しくご説明します。使うのは、患者さんの情報を含まない材料だけです。続けるかどうかは、ご覧になってからお決めください。</p>
+  <p style="margin-top: 28px"><a class="btn" href="https://comix.eeasy.jp/Reskilling_Training_Value_Pack_takanosan">45分のZoomオンライン商談の日時を選ぶ</a></p>
+  <details class="ask6"><summary>オンライン商談で、あわせてうかがいたいこと</summary><ol><li>いまお使いのAIツールと契約プランは何ですか。外部に任せておられる範囲と、院内で身につけたい範囲も教えてください。</li><li>患者さんやスタッフの情報の取り扱いについて、AIに関わる院内の決まりはありますか。</li><li>会議の記録、評価と面談の準備、教材、コラムなどの「書く仕事」は、月に何件ほど、1件に何分ほどかかっていますか。</li><li>「未来の意思決定」と「新規プロジェクト」で、次に決めたいことは何ですか。</li><li>「マネージメント」で、いちばん時間を取られているのはどの場面ですか。</li><li>不動産部門では、どんな作業を、どなたが、どのくらいの頻度でされていますか。</li></ol></details>
 </div></section>
 
 <div class="notes"><div class="wrap">
@@ -1460,6 +1611,10 @@ p, dd, li { text-wrap: pretty; }
     <li>2人の役割分担、最初の3か月の進め方、満足の変化は、当社の案と想定です。満足度や成果の改善を保証するものではありません。</li>
     <li>不動産部門の作業内容と、お使いのAIの契約は、まだ詳しくうかがっていません。うかがった内容に合わせて見直します。</li>
     <li>AIに入れてよい情報の範囲は、貴院の規程に合わせて決めます。会議の録音では、患者さんの個別の話を対象から外す前提です。本ページは、法的・医療上の助言ではありません。</li>
+    <li>12か月後の姿、12か月の歩み、30分の使い方は、当社の想定と案です。求人ページと理念のページのお言葉は、貴院サイトの<a href="https://tokushima-dental.com/recruit/index.html">求人ページ</a>、<a href="https://tokushima-dental.com/recruit/goodpoint_dr.html">歯科医師の求人ページ</a>、<a href="https://tokushima-dental.com/philosophy.html">理念のページ</a>（2026年12月10日閲覧）からの引用です。</li>
+    <li>費用はすべて税別です。契約期間・支払条件・対象などの詳細は、契約書と各サービスの資料でご確認ください。時間の試算の初期値は、すべて当社が置いた仮定です。</li>
+    <li>自社の実測は「生産性15.4人分 AI経営実測記録」（2026年8月21日）と「AI支援メニュー一覧」（2026年11月2日）によります。換算の係数は自社基準です。生産能力の実測値であり、成果を保証するものではありません。</li>
+    <li>取引実績は当社の集計です（1,870社は当社の公式サイトに掲載）。3つの数は集計の時点が異なり、合計した数ではありません。</li>
     <li>鈴木の経歴は「生成AI活用顧問 サービス概要」（2026年4月29日）によります。</li>
   </ul>
 </div></div>
@@ -1467,7 +1622,7 @@ p, dd, li { text-wrap: pretty; }
 
 <footer><div class="wrap">
   <div><b>鈴木章裕</b><br />株式会社コミクス 代表取締役</div>
-  <div>Web：<a href="https://www.comix.co.jp/">https://www.comix.co.jp/</a><br />30分オンライン面談の日時調整：<a href="https://comix.eeasy.jp/suzuki/online">https://comix.eeasy.jp/suzuki/online</a></div>
+  <div>Web：<a href="https://www.comix.co.jp/">https://www.comix.co.jp/</a><br />45分Zoomオンライン商談の日時調整：<a href="https://comix.eeasy.jp/Reskilling_Training_Value_Pack_takanosan">https://comix.eeasy.jp/Reskilling_Training_Value_Pack_takanosan</a></div>
 </div></footer>
 
 <script>
@@ -1518,6 +1673,9 @@ p, dd, li { text-wrap: pretty; }
     }
   });
 })();
+
+(function () { var h = document.getElementById("h"), oh = document.getElementById("oh"), rm = document.getElementById("rm"), rt = document.getElementById("rt"); function f() { var v = Number(h.value), hours = 200000 / v; oh.innerHTML = v.toLocaleString("ja-JP") + "<small>円</small>"; rt.textContent = String(Math.round(hours * 10) / 10); rm.textContent = String(Math.round((hours / 20) * 60)); } h.addEventListener("input", f); f(); })();
+(function(){var g=function(i){return document.getElementById(i)};function f(){var n=+g('i_n').value,m=+g('i_m').value,r=+g('i_r').value;g('o_n').innerHTML=n+'<small>件</small>';g('o_m').innerHTML=m+'<small>分</small>';g('o_r').innerHTML=r+'<small>％</small>';var s=n*m/60*r/100;g('sv').textContent=Math.round(s*10)/10;g('sy').textContent=Math.round(s*12);}['i_n','i_m','i_r'].forEach(function(i){g(i).addEventListener('input',f)});f();})();
 </script>
 </body>
 </html>
