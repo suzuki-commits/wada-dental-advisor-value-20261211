@@ -1,0 +1,1523 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex,nofollow" />
+<title>7つの課題に、2人の顧問がお答えします｜和田歯科医院 様｜株式会社コミクス</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet" />
+<style>
+      :root {
+        --ink: #221714;
+        --text: #2f2a28;
+        --note: #4b4643;
+        --blue: #0068b6;
+        --deep: #003a66;
+        --wash: #eef5fb;
+        --wash2: #dcebf7;
+        --sun: #fb4113;
+        --sun-deep: #c9300a;
+        --sun-wash: #fff2ec;
+        --line: #d1d3d7;
+        --band: #f5f6f7;
+        --display:
+          "Zen Kaku Gothic New", "Noto Sans JP", "Hiragino Sans", "Yu Gothic",
+          sans-serif;
+        --body:
+          "Noto Sans JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+        --num: "Barlow Condensed", "Zen Kaku Gothic New", sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: #fff;
+        color: var(--text);
+        font-family: var(--body);
+        font-size: 18px;
+        line-height: 1.85;
+        line-break: strict;
+      }
+      .wrap {
+        width: min(1080px, 100% - 48px);
+        margin-inline: auto;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--display);
+        color: var(--ink);
+        font-weight: 900;
+        line-height: 1.4;
+        margin: 0;
+        text-wrap: balance;
+        word-break: auto-phrase;
+      }
+      p {
+        margin: 0;
+      }
+      a {
+        color: var(--blue);
+      }
+      :focus-visible {
+        outline: 3px solid var(--sun);
+        outline-offset: 3px;
+      }
+
+      .top {
+        border-bottom: 1px solid var(--line);
+        font-size: 15px;
+        color: var(--note);
+      }
+      .top .wrap {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+        padding: 12px 0;
+      }
+      .top b {
+        color: var(--blue);
+        letter-spacing: 0.04em;
+      }
+
+      /* hero */
+      .hero {
+        background: linear-gradient(
+          180deg,
+          var(--wash2) 0%,
+          var(--wash) 46%,
+          #fff 100%
+        );
+        padding: 64px 0 72px;
+      }
+      .hero .wrap {
+        display: grid;
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+        gap: 56px;
+        align-items: center;
+      }
+      .to {
+        border-left: 5px solid var(--blue);
+        padding-left: 16px;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 1.7;
+        margin-bottom: 28px;
+      }
+      h1 {
+        font-size: clamp(34px, 4.7vw, 56px);
+        line-height: 1.32;
+        letter-spacing: 0.01em;
+      }
+      h1 em {
+        font-style: normal;
+        color: var(--blue);
+      }
+      .h1sub {
+        text-wrap: balance;
+        word-break: auto-phrase;
+        font-family: var(--display);
+        font-weight: 700;
+        font-size: clamp(20px, 2vw, 24px);
+        line-height: 1.6;
+        color: var(--ink);
+        margin-top: 20px;
+      }
+      .lead {
+        margin-top: 22px;
+      }
+
+      /* paper */
+      .paper {
+        background: #fff;
+        border-radius: 6px;
+        box-shadow:
+          0 1px 0 rgba(0, 58, 102, 0.08),
+          0 24px 48px -16px rgba(0, 58, 102, 0.28);
+        padding: 30px 30px 26px;
+        position: relative;
+      }
+      .smp {
+        display: inline-block;
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--sun-deep);
+        background: var(--sun-wash);
+        padding: 3px 10px;
+        border-radius: 3px;
+        line-height: 1.6;
+      }
+      .paper .when {
+        font-size: 16px;
+        color: var(--note);
+        margin-top: 14px;
+      }
+      .paper h2 {
+        font-size: 27px;
+        margin: 2px 0 14px;
+      }
+      .paper ol {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        counter-reset: p;
+      }
+      .paper li {
+        counter-increment: p;
+        display: grid;
+        grid-template-columns: 38px 1fr;
+        border-top: 1px solid var(--line);
+        padding: 14px 0 13px;
+      }
+      .paper li::before {
+        content: counter(p);
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 32px;
+        line-height: 1.1;
+        color: var(--blue);
+      }
+      .paper li b {
+        display: block;
+        color: var(--ink);
+        font-size: 18px;
+        line-height: 1.6;
+      }
+      .paper li span {
+        display: block;
+        font-size: 16px;
+        line-height: 1.65;
+        color: var(--note);
+        margin-top: 3px;
+      }
+      .paper .done {
+        border-top: 1px solid var(--line);
+        padding-top: 14px;
+        font-size: 16px;
+        line-height: 1.75;
+        color: var(--note);
+      }
+      .paper .done b {
+        color: var(--ink);
+      }
+
+      /* sections */
+      section {
+        padding: 84px 0;
+      }
+      section.band {
+        background: var(--band);
+      }
+      h2.t {
+        font-size: clamp(28px, 3.5vw, 40px);
+      }
+      .intro {
+        margin-top: 18px;
+        max-width: 44em;
+      }
+      .tag {
+        display: inline-block;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1.6;
+        color: var(--note);
+        border: 1px solid var(--line);
+        background: #fff;
+        padding: 2px 10px;
+        border-radius: 3px;
+        margin-right: 8px;
+      }
+
+      /* week */
+      .week {
+        margin-top: 44px;
+        border-top: 2px solid var(--ink);
+      }
+      .day {
+        display: grid;
+        grid-template-columns: 190px minmax(0, 1fr) 330px;
+        gap: 36px;
+        padding: 34px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .day .w {
+        font-family: var(--display);
+        font-weight: 900;
+        font-size: 22px;
+        line-height: 1.5;
+        color: var(--blue);
+      }
+      .day .w small {
+        display: block;
+        font-family: var(--body);
+        font-weight: 500;
+        font-size: 16px;
+        color: var(--note);
+      }
+      .day h3 {
+        font-size: clamp(23px, 2.3vw, 28px);
+        margin-bottom: 10px;
+      }
+      .day dl {
+        margin: 0;
+        display: grid;
+        gap: 10px;
+        align-content: start;
+        font-size: 17px;
+        line-height: 1.7;
+      }
+      .day dl div {
+        padding: 12px 16px;
+        border-radius: 4px;
+        background: var(--wash);
+      }
+      .day dl div.me {
+        background: var(--deep);
+        color: #fff;
+      }
+      .day dt {
+        font-weight: 700;
+        font-size: 14.5px;
+        color: var(--blue);
+      }
+      .day .me dt {
+        color: #bfe0fb;
+      }
+      .day dd {
+        margin: 0;
+      }
+
+      /* words */
+      .words {
+        margin-top: 40px;
+        display: grid;
+        gap: 14px;
+      }
+      .word {
+        display: grid;
+        grid-template-columns: minmax(0, 0.85fr) 44px minmax(0, 1.5fr);
+        align-items: center;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        overflow: hidden;
+      }
+      .word .q {
+        padding: 26px 24px;
+        font-size: 18px;
+        font-weight: 500;
+        color: var(--note);
+        line-height: 1.7;
+      }
+      .word .ar {
+        font-size: 26px;
+        color: var(--sun);
+        font-weight: 700;
+        text-align: center;
+        line-height: 1;
+      }
+      .word .a {
+        padding: 24px 28px;
+        background: #fff;
+      }
+      .word h3 {
+        font-size: 24px;
+        margin-bottom: 6px;
+      }
+
+      /* others */
+      .three {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 28px;
+      }
+      .three > div {
+        border-top: 4px solid var(--blue);
+        padding-top: 20px;
+      }
+      .three .who {
+        font-weight: 700;
+        font-size: 16px;
+        color: var(--blue);
+      }
+      .three h3 {
+        font-size: 25px;
+        margin: 4px 0 10px;
+      }
+      .vision {
+        margin-top: 48px;
+        background: var(--deep);
+        color: #fff;
+        border-radius: 6px;
+        padding: 40px 44px;
+        font-family: var(--display);
+        font-weight: 700;
+        font-size: clamp(20px, 2.3vw, 26px);
+        line-height: 1.75;
+      }
+      .vision small {
+        display: block;
+        font-family: var(--body);
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 1.8;
+        color: #d5e6f5;
+        margin-top: 10px;
+      }
+
+      /* how */
+      .how {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 48px;
+        align-items: start;
+      }
+      .gets {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .gets li {
+        padding: 18px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .gets li:first-child {
+        border-top: 1px solid var(--line);
+      }
+      .gets b {
+        display: block;
+        font-family: var(--display);
+        font-weight: 900;
+        font-size: 21px;
+        color: var(--ink);
+        line-height: 1.6;
+      }
+      .chat {
+        background: var(--wash);
+        border-radius: 6px;
+        padding: 26px;
+      }
+      .chat p.b {
+        max-width: 88%;
+        padding: 14px 18px;
+        border-radius: 14px;
+        margin-top: 14px;
+        font-size: 17px;
+        line-height: 1.75;
+      }
+      .chat .me {
+        background: var(--blue);
+        color: #fff;
+        margin-left: auto;
+        border-bottom-right-radius: 3px;
+      }
+      .chat .ai {
+        background: #fff;
+        border-bottom-left-radius: 3px;
+      }
+      .chat .cap {
+        margin-top: 18px;
+        font-weight: 700;
+        color: var(--ink);
+        font-size: 17px;
+      }
+      .mins {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: 10fr 15fr 8fr;
+        gap: 4px;
+      }
+      .mins div {
+        background: var(--wash2);
+        padding: 20px 22px;
+        font-size: 17px;
+        line-height: 1.7;
+      }
+      .mins div:nth-child(2) {
+        background: var(--blue);
+        color: #fff;
+      }
+      .mins b {
+        display: block;
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 34px;
+        line-height: 1.15;
+      }
+      .mins b small {
+        font-family: var(--display);
+        font-size: 18px;
+        font-weight: 700;
+        margin-left: 2px;
+      }
+
+      /* steps */
+      .steps {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 22px;
+        list-style: none;
+        padding: 0;
+      }
+      .steps li {
+        background: #fff;
+        border-radius: 6px;
+        padding: 26px 24px 24px;
+        border-top: 6px solid var(--wash2);
+        display: flex;
+        flex-direction: column;
+      }
+      .steps li:nth-child(2) {
+        border-color: #9cc8ea;
+      }
+      .steps li:nth-child(3) {
+        border-color: #4a98d3;
+      }
+      .steps li:nth-child(4) {
+        border-color: var(--deep);
+      }
+      .steps .m {
+        font-family: var(--display);
+        font-weight: 900;
+        color: var(--blue);
+        font-size: 19px;
+      }
+      .steps h3 {
+        font-size: 23px;
+        margin: 4px 0 12px;
+      }
+      .steps p {
+        font-size: 17px;
+        line-height: 1.8;
+      }
+      .steps .st {
+        margin-top: auto;
+        padding-top: 16px;
+        font-weight: 700;
+        color: var(--ink);
+      }
+      .steps .st small {
+        display: block;
+        font-size: 14.5px;
+        color: var(--sun-deep);
+      }
+
+      /* fee */
+      .fee {
+        margin-top: 36px;
+        display: grid;
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        gap: 44px;
+        align-items: start;
+      }
+      .price {
+        border: 2px solid var(--ink);
+        border-radius: 6px;
+        padding: 30px 32px;
+      }
+      .price .p {
+        font-family: var(--display);
+        font-weight: 900;
+        font-size: clamp(30px, 3.4vw, 40px);
+        color: var(--ink);
+        line-height: 1.35;
+      }
+      .price .p small {
+        font-size: 20px;
+      }
+      .price hr {
+        border: 0;
+        border-top: 1px solid var(--line);
+        margin: 20px 0;
+      }
+      .price .p2 {
+        font-family: var(--display);
+        font-weight: 900;
+        font-size: 27px;
+        color: var(--ink);
+        line-height: 1.4;
+      }
+      .calc {
+        background: var(--wash);
+        border-radius: 6px;
+        padding: 30px 32px;
+      }
+      .calc h3 {
+        font-size: 24px;
+      }
+      .calc label {
+        display: block;
+        margin-top: 14px;
+        font-weight: 500;
+      }
+      .calc output {
+        font-family: var(--num);
+        font-weight: 600;
+        font-size: 30px;
+        color: var(--blue);
+        margin-left: 8px;
+      }
+      .calc output small {
+        font-family: var(--body);
+        font-size: 16px;
+        margin-left: 2px;
+      }
+      .calc input {
+        width: 100%;
+        accent-color: var(--blue);
+        height: 32px;
+      }
+      .calc .r {
+        margin-top: 12px;
+        font-family: var(--display);
+        font-weight: 700;
+        font-size: 21px;
+        line-height: 1.7;
+        color: var(--ink);
+      }
+      .calc .r b {
+        font-family: var(--num);
+        font-size: 42px;
+        font-weight: 600;
+        color: var(--sun-deep);
+        line-height: 1.1;
+        margin: 0 3px;
+      }
+      .asm {
+        margin-top: 12px;
+        font-size: 16px;
+        line-height: 1.75;
+        color: var(--note);
+      }
+      .ref {
+        margin-top: 36px;
+        border-top: 1px solid var(--line);
+        padding-top: 22px;
+      }
+
+      /* honest / pick */
+      .hon {
+        margin-top: 36px;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 28px;
+      }
+      .hon h3 {
+        font-size: 22px;
+        margin-bottom: 8px;
+      }
+      .pick {
+        background: var(--deep);
+        color: #fff;
+      }
+      .pick h2 {
+        color: #fff;
+      }
+      .pick .ask {
+        font-family: var(--display);
+        font-weight: 700;
+        font-size: clamp(21px, 2.4vw, 27px);
+        margin-top: 16px;
+        line-height: 1.6;
+        color: #fff;
+      }
+      .pick ul {
+        list-style: none;
+        padding: 0;
+        margin: 32px 0 30px;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+      }
+      .pick li {
+        background: #fff;
+        color: var(--ink);
+        border-radius: 6px;
+        padding: 26px 24px;
+      }
+      .pick li b {
+        display: block;
+        font-family: var(--display);
+        font-weight: 900;
+        font-size: 23px;
+        line-height: 1.5;
+        color: var(--blue);
+      }
+      .pick li span {
+        display: block;
+        font-size: 17px;
+        line-height: 1.75;
+        margin-top: 6px;
+        color: var(--text);
+      }
+      .pick p.l {
+        max-width: 44em;
+        color: #e6f1fa;
+      }
+
+      .notes {
+        padding: 56px 0 48px;
+        font-size: 16px;
+        line-height: 1.8;
+        color: var(--note);
+      }
+      .notes h2 {
+        font-size: 21px;
+        margin-bottom: 12px;
+      }
+      .notes ul {
+        margin: 0;
+        padding-left: 1.2em;
+      }
+      .notes li + li {
+        margin-top: 6px;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 30px 0 56px;
+        font-size: 17px;
+      }
+      footer .wrap {
+        display: flex;
+        justify-content: space-between;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+
+      @media (max-width: 900px) {
+        body {
+          font-size: 17px;
+        }
+        .wrap {
+          width: min(1080px, 100% - 40px);
+        }
+        .hero {
+          padding: 44px 0 48px;
+        }
+        .hero .wrap,
+        .how,
+        .fee {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 36px;
+        }
+        section {
+          padding: 60px 0;
+        }
+        .day {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 12px;
+          padding: 30px 0;
+        }
+        .day dl {
+          margin-top: 8px;
+        }
+        .word {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .word .q {
+          padding: 20px 22px 8px;
+        }
+        .word .ar {
+          text-align: left;
+          padding-left: 22px;
+          transform: none;
+        }
+        .word .ar span {
+          display: inline-block;
+          transform: rotate(90deg);
+        }
+        .word .a {
+          padding: 10px 22px 24px;
+        }
+        .three,
+        .hon,
+        .pick ul,
+        .steps {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .mins {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .vision {
+          padding: 30px 24px;
+        }
+        .paper,
+        .price,
+        .calc {
+          padding: 24px 22px;
+        }
+        .steps .st {
+          margin-top: 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+    /* overview */
+.ov {
+  margin-top: 36px;
+  border-top: 2px solid var(--ink);
+}
+.ovh,
+.ovr {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.25fr) minmax(0, 0.8fr);
+  gap: 28px;
+  align-items: center;
+}
+.ovh {
+  padding: 12px 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--note);
+  border-bottom: 1px solid var(--line);
+}
+.ovr {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none;
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.65;
+}
+.ovr:hover {
+  background: var(--wash);
+}
+.ovr .k {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  align-items: center;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--ink);
+  word-break: auto-phrase;
+}
+.ovr i {
+  font-style: normal;
+  font-family: var(--num);
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 1;
+  color: var(--blue);
+}
+.ovr .g {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--sun-deep);
+  word-break: auto-phrase;
+}
+
+/* case */
+.case {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: 44px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 38px 40px;
+  margin-top: 24px;
+  scroll-margin-top: 20px;
+}
+.case:first-of-type {
+  margin-top: 40px;
+}
+.case .no {
+  display: block;
+  font-family: var(--num);
+  font-weight: 600;
+  font-size: 52px;
+  line-height: 1;
+  color: var(--blue);
+}
+.case .hd h3 {
+  font-size: 27px;
+  margin: 8px 0 12px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.case .q {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--note);
+}
+.case .q + .q {
+  margin-top: 6px;
+}
+.duo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+.duo > div {
+  background: var(--wash);
+  border-radius: 6px;
+  padding: 20px 22px;
+  font-size: 17px;
+  line-height: 1.75;
+}
+.duo b {
+  display: block;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+.duo .s b {
+  color: var(--sun-deep);
+}
+.duo .s {
+  background: var(--sun-wash);
+}
+.duo .h b {
+  color: var(--blue);
+}
+.turn {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) 40px minmax(0, 1.15fr);
+  align-items: center;
+}
+.turn > div {
+  padding: 16px 20px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--note);
+  height: 100%;
+  word-break: auto-phrase;
+}
+.turn small {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 700;
+}
+.turn .ar {
+  text-align: center;
+  color: var(--sun);
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1;
+}
+.turn .to2 {
+  background: var(--deep);
+  border-color: var(--deep);
+  color: #fff;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 19px;
+}
+.turn .to2 small {
+  font-family: var(--body);
+  color: #bfe0fb;
+}
+.mt {
+  margin: 18px 0 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+  font-size: 16.5px;
+  line-height: 1.7;
+}
+.mt dt {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--blue);
+}
+.mt dd {
+  margin: 0;
+}
+
+/* people */
+.ppl {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px;
+}
+.ppl > div {
+  border-top: 5px solid var(--sun);
+  padding: 24px 0 0;
+  display: flex;
+  flex-direction: column;
+}
+.ppl > div + div {
+  border-color: var(--blue);
+}
+.ppl .who {
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--sun-deep);
+}
+.ppl > div + div .who {
+  color: var(--blue);
+}
+.ppl h3 {
+  font-size: 34px;
+  margin: 2px 0 10px;
+}
+.ppl h3 small {
+  font-family: var(--body);
+  font-weight: 500;
+  font-size: 17px;
+  color: var(--note);
+  margin-left: 14px;
+}
+.ppl ul {
+  margin: 14px 0 18px;
+  padding-left: 1.2em;
+}
+.ppl .fq {
+  margin-top: auto;
+  background: var(--band);
+  border-radius: 6px;
+  padding: 14px 20px;
+}
+.ppl .fq b {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 24px;
+  color: var(--ink);
+  margin: 0 6px;
+}
+
+/* six */
+.six {
+  list-style: none;
+  margin: 36px 0 0;
+  padding: 0;
+  background: #fff;
+  border-radius: 8px;
+}
+.six li {
+  display: grid;
+  grid-template-columns: 130px minmax(0, 1fr) 270px;
+  gap: 32px;
+  padding: 26px 32px;
+  border-bottom: 1px solid var(--line);
+  align-items: center;
+}
+.six li:last-child {
+  border-bottom: 0;
+}
+.six .n b {
+  display: block;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 1.3;
+  color: var(--blue);
+}
+.six .n span {
+  display: block;
+  font-size: 15px;
+  color: var(--note);
+}
+.six .n em {
+  display: block;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--ink);
+}
+.six h3 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+.six p {
+  font-size: 17px;
+  line-height: 1.75;
+}
+.six .rs {
+  border-left: 4px solid var(--sun);
+  padding-left: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.6;
+}
+.six .rs small {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--note);
+}
+
+/* check */
+.chk {
+  margin-top: 36px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 40px;
+  align-items: start;
+}
+.chk fieldset {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 0;
+  padding: 16px 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: center;
+  min-width: 0;
+}
+.chk legend {
+  float: left;
+  padding: 0;
+  font-weight: 500;
+  line-height: 1.6;
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  align-items: center;
+}
+.chk legend i {
+  font-style: normal;
+  font-family: var(--num);
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 1;
+  color: var(--blue);
+}
+.pts {
+  display: flex;
+  gap: 8px;
+}
+.pts label {
+  position: relative;
+  cursor: pointer;
+}
+.pts input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+.pts span {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  font-family: var(--num);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--note);
+}
+.pts input:hover + span {
+  border-color: var(--blue);
+}
+.pts input:checked + span {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+.pts input:focus-visible + span {
+  outline: 3px solid var(--sun);
+  outline-offset: 2px;
+}
+.res {
+  background: var(--deep);
+  color: #fff;
+  border-radius: 8px;
+  padding: 28px 30px;
+  position: sticky;
+  top: 20px;
+}
+.res .rt {
+  font-size: 16px;
+  color: #d5e6f5;
+}
+.res .rv b {
+  font-family: var(--num);
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 1.1;
+}
+.res .rv span {
+  font-size: 18px;
+  margin-left: 8px;
+}
+.res .rf {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 21px;
+  line-height: 1.6;
+  margin-top: 4px;
+}
+.res .rf a {
+  display: block;
+  color: #fff;
+}
+.res .rm {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #d5e6f5;
+  margin-top: 10px;
+}
+.btn {
+  display: inline-block;
+  background: #fff;
+  color: var(--deep);
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 20px;
+  line-height: 1.5;
+  padding: 16px 32px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.btn:hover {
+  background: var(--wash2);
+}
+
+@media (max-width: 900px) {
+  .ovh {
+    display: none;
+  }
+  .ovr {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+    padding: 18px 0;
+  }
+  .ovr > span:not(.k) {
+    padding-left: 42px;
+  }
+  .case {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding: 28px 22px;
+  }
+  .case .hd h3 {
+    font-size: 25px;
+  }
+  .duo,
+  .mt,
+  .ppl,
+  .chk {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .turn {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .turn .ar {
+    transform: rotate(90deg);
+    padding: 8px 0;
+    justify-self: center;
+  }
+  .six li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding: 24px 22px;
+  }
+  .six .n {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .chk fieldset {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .res {
+    position: static;
+  }
+  .ppl h3 small {
+    display: block;
+    margin-left: 0;
+  }
+}
+
+/* 微調整 */
+.hero .wrap { grid-template-columns: minmax(0, 1.28fr) minmax(0, 0.72fr); }
+h1 { font-size: clamp(32px, 3.9vw, 48px); }
+p, dd, li { text-wrap: pretty; }
+.case .q, .turn > div, .ovr > span { text-wrap: balance; word-break: auto-phrase; }
+@media (max-width: 900px) {
+  .hero .wrap { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span><b>COMIX</b>　株式会社コミクス</span><span>2026年12月11日</span></div></div>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="to">医療法人 和田歯科医院<br />理事長 和田 匡史 様</div>
+    <h1>和田様の7つの課題に、<br /><em>2人の顧問がお答えします。</em></h1>
+    <p class="h1sub">鈴木章裕と橋本剛が、生成AI活用顧問としてご提供できることと、和田様の満足の変化をまとめました。</p>
+    <p class="lead">事前アンケートのご回答を7つの課題に整理し、課題ごとに「2人が何をするか」「手元に何が残るか」「和田様の毎日がどう変わるか」をお答えします。</p>
+  </div>
+  <aside class="paper" aria-label="満足が上がる3つの場面">
+    <span class="smp">当社の想定</span>
+    <h2 style="margin-top: 12px">満足が上がる、3つの場面</h2>
+    <ol>
+      <li><div><b>自分で使える</b><span>話しかけるだけで、会議の資料や教材の案ができる</span></div></li>
+      <li><div><b>手が空く</b><span>準備と催促が減り、人と話す時間が増える</span></div></li>
+      <li><div><b>決められる</b><span>反対意見まで見たうえで、納得して決める</span></div></li>
+    </ol>
+  </aside>
+</div></header>
+
+<main>
+<section id="s1"><div class="wrap">
+  <h2 class="t">7つの課題と、満足の変化</h2>
+  <p class="intro">課題は、2026年12月1日の事前アンケートのご回答から整理しました。行を押すと、詳しい内容に移ります。</p>
+  <div class="ov" aria-label="7つの課題と、提供内容、満足の変化">
+    <div class="ovh"><span>和田様の課題</span><span>2人がご提供すること</span><span>満足の変化</span></div>
+    <a class="ovr" href="#c1"><span class="k"><i>1</i>AIを自分で使いこなしたい</span><span>実際の仕事を一緒に動かし、和田様専用の「型」にする</span><span class="g">自分で使えている手応え</span></a>
+    <a class="ovr" href="#c2"><span class="k"><i>2</i>マネジメントの負担を軽くしたい</span><span>会議と面談の準備を、AIが下ごしらえする流れをつくる</span><span class="g">人と向き合う時間が戻る</span></a>
+    <a class="ovr" href="#c3"><span class="k"><i>3</i>未来の意思決定と、新規プロジェクトを進めたい</span><span>材料はAIでそろえ、判断は経営者どうしで検討する</span><span class="g">納得して決められる</span></a>
+    <a class="ovr" href="#c4"><span class="k"><i>4</i>不動産部門の手間を減らしたい</span><span>作業を一覧にし、手順の決まったものから手を離す</span><span class="g">気がかりが1つ減る</span></a>
+    <a class="ovr" href="#c5"><span class="k"><i>5</i>スタッフの成長を後押ししたい</span><span>勉強会の教材と、確認テストの案をつくる</span><span class="g">人が育つ手応え</span></a>
+    <a class="ovr" href="#c6"><span class="k"><i>6</i>情報漏洩の心配なく使いたい</span><span>AIに入れてよい情報の線引きを、1枚の表にする</span><span class="g">迷わず使える安心</span></a>
+    <a class="ovr" href="#c7"><span class="k"><i>7</i>AIの道具と契約を、納得して選びたい</span><span>いまお使いのものを、4つの視点で点検する</span><span class="g">選んだ理由がはっきりする</span></a>
+  </div>
+</div></section>
+
+<section id="s2" class="band"><div class="wrap">
+  <h2 class="t">課題ごとに、2人がすること</h2>
+  <p class="intro"><span class="tag">当社の案</span>「」の中は、事前アンケートのご回答です。「いま」の欄は当社の想定ですので、違うところはお知らせください。</p>
+
+  <article class="case" id="c1">
+    <div class="hd"><span class="no">1</span><h3>AIを自分で<wbr />使いこなしたい</h3><p class="q">「私はほとんどチャットしかつかえない」</p><p class="q">「適切な操作方法や指示（プロンプト）に自信がない」</p></div>
+    <div>
+      <div class="duo">
+        <div class="s"><b>鈴木がすること</b><p>毎日の経営で使っているAIの画面をお見せし、理事長の仕事のどこをAIに任せ、どこを和田様が持つかを一緒に決めます。</p></div>
+        <div class="h"><b>橋本がすること</b><p>和田様の今週の仕事を題材に、画面を見ながら一緒に動かします。うまくいった頼み方は「型」に残し、医院の理念や体制を書いた1枚で、毎回の説明を省きます。</p></div>
+      </div>
+      <div class="turn"><div><small>いま</small>聞いて、読んで、そこで終わりやすい</div><span class="ar" aria-hidden="true">→</span><div class="to2"><small>これから</small>話した内容が、資料や手順書として残る</div></div>
+      <dl class="mt"><div><dt>手元に残るもの</dt><dd>和田様専用の型、医院の前提をまとめた1枚</dd></div><div><dt>変化の確かめ方</dt><dd>お一人で動かせる型の数</dd></div></dl>
+    </div>
+  </article>
+
+  <article class="case" id="c2">
+    <div class="hd"><span class="no">2</span><h3>マネジメントの<wbr />負担を軽くしたい</h3><p class="q">「負担はマネージメント」</p></div>
+    <div>
+      <div class="duo">
+        <div class="s"><b>鈴木がすること</b><p>和田様が持つ仕事と、幹部の方に任せる仕事の分け方を、経営者どうしでご相談します。</p></div>
+        <div class="h"><b>橋本がすること</b><p>会議の議題案、議事録、宿題の一覧をAIが整える流れを一緒につくります。面談は、氏名を記号に置き換えたメモから、質問と伝え方の案が出る型にします。</p></div>
+      </div>
+      <div class="turn"><div><small>いま</small>準備、確認、催促が和田様に集まる</div><span class="ar" aria-hidden="true">→</span><div class="to2"><small>これから</small>準備はAIが済ませ、人と話すことに時間を使う</div></div>
+      <dl class="mt"><div><dt>手元に残るもの</dt><dd>会議の型、面談準備の型</dd></div><div><dt>変化の確かめ方</dt><dd>会議と面談の準備にかかる、月あたりの時間</dd></div></dl>
+    </div>
+  </article>
+
+  <article class="case" id="c3">
+    <div class="hd"><span class="no">3</span><h3>未来の意思決定と、<wbr />新規プロジェクトを<wbr />進めたい</h3><p class="q">「やりたいのは未来の意思決定、新規プロジェクト」</p></div>
+    <div>
+      <div class="duo">
+        <div class="s"><b>鈴木がすること</b><p>7社を創業した経験から、進める理由とやめる理由の両方を一緒に検討します。決めるのは和田様です。鈴木は、見落としと反対意見を遠慮なくお伝えします。</p></div>
+        <div class="h"><b>橋本がすること</b><p>市場、競合、採算を出典つきで調べるAIの使い方をお伝えします。経営の数字は、個人が分からない集計表から、増減の理由の案が出る型にします。</p></div>
+      </div>
+      <div class="turn"><div><small>いま</small>壁打ちはできても、決め手が足りない</div><span class="ar" aria-hidden="true">→</span><div class="to2"><small>これから</small>反対意見まで見たうえで、納得して決める</div></div>
+      <dl class="mt"><div><dt>手元に残るもの</dt><dd>論点と反対意見を並べた「判断の1枚」、決めた理由の記録</dd></div><div><dt>変化の確かめ方</dt><dd>検討を始めてから、決めるまでの日数</dd></div></dl>
+    </div>
+  </article>
+
+  <article class="case" id="c4">
+    <div class="hd"><span class="no">4</span><h3>不動産部門の<wbr />手間を減らしたい</h3><p class="q">「不動産屋部門の自動化」</p></div>
+    <div>
+      <div class="duo">
+        <div class="s"><b>鈴木がすること</b><p>どの作業から手を付けると経営に効くか、優先順位を一緒に決めます。</p></div>
+        <div class="h"><b>橋本がすること</b><p>作業を一覧にし、書類の作成や転記のような手順の決まったものを1つ選びます。AIの下書きを人が確かめて仕上げる流れを、担当の方と一緒につくります。</p></div>
+      </div>
+      <div class="turn"><div><small>いま</small>気になりながら、手を付ける時間がない</div><span class="ar" aria-hidden="true">→</span><div class="to2"><small>これから</small>決まった作業は、確かめるだけで進む</div></div>
+      <dl class="mt"><div><dt>手元に残るもの</dt><dd>作業の一覧と優先順位、最初の1つの手順書</dd></div><div><dt>変化の確かめ方</dt><dd>決まった作業にかかる、月あたりの時間</dd></div></dl>
+    </div>
+  </article>
+
+  <article class="case" id="c5">
+    <div class="hd"><span class="no">5</span><h3>スタッフの成長を<wbr />後押ししたい</h3><p class="q">「従業員エンゲージメントや学習効果の向上」</p></div>
+    <div>
+      <div class="duo">
+        <div class="s"><b>鈴木がすること</b><p>まず和田様、次に幹部の方へと、AIを広げる順番と伝え方を一緒に考えます。</p></div>
+        <div class="h"><b>橋本がすること</b><p>院内の手順書と研修資料から、勤務医・衛生士の教材と確認テストの案をつくる型をご用意します。中身は、指導役の先生に確かめていただきます。</p></div>
+      </div>
+      <div class="turn"><div><small>いま</small>教える準備が、忙しい先生に偏りやすい</div><span class="ar" aria-hidden="true">→</span><div class="to2"><small>これから</small>和田様の考え方が教材になり、何度でも学べる</div></div>
+      <dl class="mt"><div><dt>手元に残るもの</dt><dd>教材と確認テストの型、幹部の方に渡す使い方の1枚</dd></div><div><dt>変化の確かめ方</dt><dd>勉強会の準備時間と、確認テストの結果</dd></div></dl>
+    </div>
+  </article>
+
+  <article class="case" id="c6">
+    <div class="hd"><span class="no">6</span><h3>情報漏洩の<wbr />心配なく使いたい</h3><p class="q">「セキュリティや情報漏洩リスク」</p></div>
+    <div>
+      <div class="duo">
+        <div class="s"><b>鈴木がすること</b><p>線引きを院内の約束ごとにするため、和田様からスタッフの方へ伝える文章を一緒につくります。</p></div>
+        <div class="h"><b>橋本がすること</b><p>お使いのAIの設定と契約を確かめ、情報を「入れない」「加工して入れる」「入れてよい」に分けた表を仕上げます。患者さんの個別の情報は「入れない」に置きます。</p></div>
+      </div>
+      <div class="turn"><div><small>いま</small>これは入れてよいのか、と手が止まる</div><span class="ar" aria-hidden="true">→</span><div class="to2"><small>これから</small>線引きが決まり、迷わず使える</div></div>
+      <dl class="mt"><div><dt>手元に残るもの</dt><dd>情報の3区分表、院内向けの約束ごと</dd></div><div><dt>変化の確かめ方</dt><dd>表のとおりに使えているかを、月に1回点検</dd></div></dl>
+    </div>
+  </article>
+
+  <article class="case" id="c7">
+    <div class="hd"><span class="no">7</span><h3>AIの道具と契約を、<wbr />納得して選びたい</h3><p class="q">ご相談の内容から、当社が整理しました。</p></div>
+    <div>
+      <div class="duo">
+        <div class="s"><b>鈴木がすること</b><p>費用に見合っているか、続けるか、見直すかを、経営者の目で一緒に考えます。</p></div>
+        <div class="h"><b>橋本がすること</b><p>お使いのものを、目的、費用、情報の扱い、引き継ぎやすさの4つの視点で点検します。替えることを前提にせず、活かせるものは活かします。</p></div>
+      </div>
+      <div class="turn"><div><small>いま</small>これでよいのか、比べる物差しがない</div><span class="ar" aria-hidden="true">→</span><div class="to2"><small>これから</small>選んだ理由を、ご自身の言葉で話せる</div></div>
+      <dl class="mt"><div><dt>手元に残るもの</dt><dd>道具と契約の点検表</dd></div><div><dt>変化の確かめ方</dt><dd>毎月の費用と、実際に使っている人の数</dd></div></dl>
+    </div>
+  </article>
+</div></section>
+
+<section id="s3"><div class="wrap">
+  <h2 class="t"><span style="white-space:nowrap">「決めること」と</span><wbr /><span style="white-space:nowrap">「動かすこと」を、</span><wbr /><span style="white-space:nowrap">2人で支えます</span></h2>
+  <p class="intro">経営の相談とAIの操作を、同じ場で進められます。決めたことを、その日のうちに動かし始めるための2人です。</p>
+  <div class="ppl">
+    <div>
+      <p class="who">決めることの相談相手</p>
+      <h3>鈴木章裕<small>代表取締役 CEO</small></h3>
+      <p>7社を創業し、4社をEXIT。経営者として、自社の仕事をAIで回しています。</p>
+      <ul><li>経営判断の壁打ちと、反対意見</li><li>新規プロジェクトを進める、やめるの検討</li><li>幹部の方への任せ方と、広げ方</li></ul>
+      <p class="fq">オンライン相談に<b>月1回</b>参加</p>
+    </div>
+    <div>
+      <p class="who">動かすことの伴走役</p>
+      <h3>橋本剛<small>CIO</small></h3>
+      <p>和田様の画面に合わせて、道具選びから型づくりまでを一緒に進めます。</p>
+      <ul><li>AIの選定と設定、情報の線引き</li><li>会議、教材、調査などの型づくり</li><li>始める前と後の比較、使い方の見直し</li></ul>
+      <p class="fq">オンライン相談に<b>月2回</b>（毎回）参加</p>
+    </div>
+  </div>
+  <div class="vision">月2回、各30分のオンライン相談と、<wbr />チャットでの随時のご相談。<small>経営者お一人のための、マンツーマンの伴走です。生成AI活用顧問は、88人の経営者に導入いただいています（2026年9月末現在）。2人の役割分担は当社の案で、ご相談の内容に合わせて変えられます。</small></div>
+</div></section>
+
+<section id="s4" class="band"><div class="wrap">
+  <h2 class="t">最初の3か月、全6回でここまで進めます</h2>
+  <p class="intro"><span class="tag">当社の案</span>1回30分で扱うことを絞って進めます。順番は、和田様のお困りごとに合わせて入れ替えます。</p>
+  <ol class="six">
+    <li><div class="n"><b>第1回</b><span>1か月目</span><em>鈴木・橋本</em></div><div><h3>出発点を決め、線引きを始める</h3><p>7つの課題に、和田様が点を付けます。AIの設定を確かめ、情報の3区分表をつくり始めます。</p></div><p class="rs"><small>手元に残るもの</small>満足度の出発点、3区分表のたたき台</p></li>
+    <li><div class="n"><b>第2回</b><span>1か月目</span><em>橋本</em></div><div><h3>最初の型を、1つつくる</h3><p>いちばん困っている仕事を1つ選び、画面を見ながら一緒に動かします。</p></div><p class="rs"><small>手元に残るもの</small>次の日から使える、最初の型</p></li>
+    <li><div class="n"><b>第3回</b><span>2か月目</span><em>鈴木・橋本</em></div><div><h3>新規プロジェクトを、検討する</h3><p>AIが並べた論点をもとに、進める理由とやめる理由を、鈴木と一緒に考えます。</p></div><p class="rs"><small>手元に残るもの</small>判断の1枚</p></li>
+    <li><div class="n"><b>第4回</b><span>2か月目</span><em>橋本</em></div><div><h3>会議の準備を、AIに回す</h3><p>次の会議の議題案をつくり、議事録と宿題の一覧ができるまでを試します。</p></div><p class="rs"><small>手元に残るもの</small>会議の型</p></li>
+    <li><div class="n"><b>第5回</b><span>3か月目</span><em>橋本</em></div><div><h3>教材を、1本つくる</h3><p>次の勉強会を題材に、教材と確認テストの案をつくります。</p></div><p class="rs"><small>手元に残るもの</small>教材と確認テストの型</p></li>
+    <li><div class="n"><b>第6回</b><span>3か月目</span><em>鈴木・橋本</em></div><div><h3>点を付け直し、次を決める</h3><p>第1回と同じ7つの課題に、もう一度点を付けます。続けるもの、やめるもの、次に取り組むものを選びます。</p></div><p class="rs"><small>手元に残るもの</small>満足度の変化、次の3か月の計画</p></li>
+  </ol>
+  <p class="asm" style="margin-top: 22px">不動産部門は、回のあいだに作業の一覧をつくり、4か月目以降に形にしていきます。評価・面談の準備と、経営数字の月次の分析も、4か月目以降に進めます。</p>
+</div></section>
+
+<section id="s5"><div class="wrap">
+  <h2 class="t">いまの満足度に、点を付けてみてください</h2>
+  <p class="intro"><span class="tag">当社の案</span>1点は「不満」、5点は「満足」です。点のいちばん低い課題から取り組み、3か月目、6か月目、12か月目に同じ質問で付け直します。</p>
+  <form class="chk" id="chk">
+    <div class="rows" id="rows"></div>
+    <div class="res" id="res" role="status" aria-live="polite">
+      <p class="rt">7つの平均</p>
+      <p class="rv"><b id="avg">－</b><span>／5点</span></p>
+      <p class="rt" style="margin-top: 18px">最初に取り組む課題</p>
+      <p class="rf" id="first">7つに点を付けると、ここに出ます。</p>
+      <p class="rm" id="remain">あと7つです。</p>
+    </div>
+  </form>
+  <p class="asm" style="margin-top: 18px">点はこの画面の中だけで計算し、どこにも送られません。ページを閉じると消えます。</p>
+</div></section>
+
+<section id="s6" class="band"><div class="wrap">
+  <h2 class="t">始める前に、お伝えしておくこと</h2>
+  <div class="hon">
+    <div><h3>点の上がり方は、お約束できません</h3><p>そのかわり、点が上がらない課題は、3か月ごとにやり方を変えるか、やめるかを一緒に決めます。</p></div>
+    <div><h3>和田様の時間を、いただきます</h3><p>月2回の30分と、あいだに試していただく時間が必要です。取り組む仕事は、1回に1つへ絞ります。</p></div>
+    <div><h3>診断と治療には、踏み込みません</h3><p>医学的な判断、評価や採用の決定は、これまでどおり和田様と先生方が行います。</p></div>
+  </div>
+</div></section>
+
+<section id="s7" class="pick"><div class="wrap">
+  <h2 class="t">7つの課題から、1つだけ教えてください</h2>
+  <p class="ask">いちばん先に軽くしたいものは、<wbr /><span style="white-space:nowrap">どれですか。</span></p>
+  <p class="l" style="margin-top: 18px">お選びいただいた課題を題材に、鈴木がオンラインで、実際に動かしながらご説明します。使うのは、患者さんの情報を含まない材料だけです。続けるかどうかは、ご覧になってからお決めください。</p>
+  <p style="margin-top: 28px"><a class="btn" href="https://comix.eeasy.jp/suzuki/online">30分オンライン面談の日時を選ぶ</a></p>
+</div></section>
+
+<div class="notes"><div class="wrap">
+  <h2>注記・出典</h2>
+  <ul>
+    <li>「」の言葉は、事前アンケート（2026年12月1日のご回答）からの引用です。課題7は、ご相談の内容から当社が整理しました。</li>
+    <li>2人の役割分担、最初の3か月の進め方、満足の変化は、当社の案と想定です。満足度や成果の改善を保証するものではありません。</li>
+    <li>不動産部門の作業内容と、お使いのAIの契約は、まだ詳しくうかがっていません。うかがった内容に合わせて見直します。</li>
+    <li>AIに入れてよい情報の範囲は、貴院の規程に合わせて決めます。会議の録音では、患者さんの個別の話を対象から外す前提です。本ページは、法的・医療上の助言ではありません。</li>
+    <li>鈴木の経歴は「生成AI活用顧問 サービス概要」（2026年4月29日）によります。</li>
+  </ul>
+</div></div>
+</main>
+
+<footer><div class="wrap">
+  <div><b>鈴木章裕</b><br />株式会社コミクス 代表取締役</div>
+  <div>Web：<a href="https://www.comix.co.jp/">https://www.comix.co.jp/</a><br />30分オンライン面談の日時調整：<a href="https://comix.eeasy.jp/suzuki/online">https://comix.eeasy.jp/suzuki/online</a></div>
+</div></footer>
+
+<script>
+(function () {
+  var Q = [
+    ["AIを自分で使いこなす", "AIを自分で使えている手応えがある"],
+    ["マネジメントの負担", "会議や面談の準備に、追われていない"],
+    ["意思決定と新規プロジェクト", "大事な判断を、納得して下せている"],
+    ["不動産部門の手間", "不動産部門は、手をかけずに回っている"],
+    ["スタッフの成長", "スタッフの成長に、手応えがある"],
+    ["情報漏洩の心配", "情報の扱いに、迷わずAIを使えている"],
+    ["AIの道具と契約", "いまのAIの道具と契約に、納得している"]
+  ];
+  var rows = document.getElementById("rows");
+  Q.forEach(function (q, i) {
+    var h = '<fieldset><legend><i>' + (i + 1) + "</i>" + q[1] + '</legend><div class="pts">';
+    for (var p = 1; p <= 5; p++) {
+      h += '<label><input type="radio" name="q' + i + '" value="' + p + '" aria-label="' + p + '点" /><span>' + p + "</span></label>";
+    }
+    rows.insertAdjacentHTML("beforeend", h + "</div></fieldset>");
+  });
+  var avg = document.getElementById("avg"), first = document.getElementById("first"), remain = document.getElementById("remain");
+  document.getElementById("chk").addEventListener("change", function () {
+    var v = Q.map(function (_, i) {
+      var c = document.querySelector('input[name="q' + i + '"]:checked');
+      return c ? Number(c.value) : null;
+    });
+    var left = v.filter(function (x) { return x === null; }).length;
+    if (left) {
+      avg.textContent = "－";
+      first.textContent = "7つに点を付けると、ここに出ます。";
+      remain.textContent = "あと" + left + "つです。";
+      return;
+    }
+    avg.textContent = (v.reduce(function (a, b) { return a + b; }, 0) / 7).toFixed(1);
+    var min = Math.min.apply(null, v);
+    var low = [];
+    v.forEach(function (x, i) { if (x === min) low.push(i); });
+    if (min === 5) {
+      first.textContent = "すべて5点です。";
+      remain.textContent = "いまの使い方を続けていただくのがよさそうです。";
+    } else if (low.length === 1) {
+      first.innerHTML = '<a href="#c' + (low[0] + 1) + '">' + (low[0] + 1) + "　" + Q[low[0]][0] + "</a>";
+      remain.textContent = "押すと、2人がすることに移ります。";
+    } else {
+      first.innerHTML = low.map(function (i) { return '<a href="#c' + (i + 1) + '">' + (i + 1) + "　" + Q[i][0] + "</a>"; }).join("");
+      remain.textContent = "同じ点が" + low.length + "つあります。この中から1つ選んでください。";
+    }
+  });
+})();
+</script>
+</body>
+</html>
